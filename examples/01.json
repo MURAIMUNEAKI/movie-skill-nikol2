@@ -1,0 +1,656 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 107,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 300,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 310,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 405,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 583,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 591,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 839,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 849,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 926,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1075,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1083,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1392,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1640,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1650,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1746,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1927,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1935,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2229,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2513,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2521,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2819,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2793,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2839,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "stop",
+      "type": "title",
+      "visual": {
+        "heading": "バスを降りたら",
+        "place": 0,
+        "credit": "AI生成背景・教材提供キャラクター",
+        "ai": true,
+        "src": "assets/places.png",
+        "kicker": "ネットの安全教室　第1章"
+      },
+      "from": 0,
+      "durationInFrames": 111,
+      "audio": "audio/stop.wav",
+      "audioOffset": 6,
+      "voiceFrames": 91,
+      "captions": [
+        {
+          "text": "バスを降りて、かばんを開けたら……。",
+          "start": 6,
+          "end": 101
+        }
+      ],
+      "narration": "バスを降りて、かばんを開けたら……。",
+      "idx": 0,
+      "pose": "p4",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "bag",
+      "type": "image",
+      "visual": {
+        "heading": "タブレットが\nない！",
+        "place": 1,
+        "credit": "AI生成背景・教材提供キャラクター",
+        "ai": true,
+        "src": "assets/places.png"
+      },
+      "from": 111,
+      "durationInFrames": 193,
+      "audio": "audio/bag.wav",
+      "audioOffset": 6,
+      "voiceFrames": 173,
+      "captions": [
+        {
+          "text": "あれっ。学校のタブレットがない！",
+          "start": 6,
+          "end": 109
+        },
+        {
+          "text": "さっきまで、あったのに。",
+          "start": 109,
+          "end": 183
+        }
+      ],
+      "narration": "あれっ。学校のタブレットがない！さっきまで、あったのに。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "call",
+      "type": "steps",
+      "visual": {
+        "heading": "気づいたらすぐ連絡",
+        "items": [
+          "家の人に伝える",
+          "学校に知らせる"
+        ],
+        "place": null,
+        "credit": "自作図解・教材提供キャラクター"
+      },
+      "from": 304,
+      "durationInFrames": 283,
+      "audio": "audio/call.wav",
+      "audioOffset": 6,
+      "voiceFrames": 263,
+      "captions": [
+        {
+          "text": "まず、安全な場所で立ち止まります。",
+          "start": 6,
+          "end": 103
+        },
+        {
+          "text": "家の人に伝えて、",
+          "start": 103,
+          "end": 154
+        },
+        {
+          "text": "学校が決めた連絡先に、すぐ知らせます。",
+          "start": 154,
+          "end": 273
+        }
+      ],
+      "narration": "まず、安全な場所で立ち止まります。家の人に伝えて、学校が決めた連絡先に、すぐ知らせます。",
+      "idx": 2,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q001"
+    },
+    {
+      "character": null,
+      "id": "lock",
+      "type": "title",
+      "visual": {
+        "heading": "早い連絡が助けに",
+        "credit": "自作図解・教材提供キャラクター"
+      },
+      "from": 587,
+      "durationInFrames": 256,
+      "audio": "audio/lock.wav",
+      "audioOffset": 6,
+      "voiceFrames": 236,
+      "captions": [
+        {
+          "text": "明日の朝まで待たないでください。",
+          "start": 6,
+          "end": 89
+        },
+        {
+          "text": "学校から、離れた場所にある端末を",
+          "start": 89,
+          "end": 169
+        },
+        {
+          "text": "ロックできることがあります。",
+          "start": 169,
+          "end": 246
+        }
+      ],
+      "narration": "明日の朝まで待たないでください。学校から、離れた場所にある端末をロックできることがあります。",
+      "idx": 3,
+      "pose": "p2",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "route",
+      "type": "steps",
+      "visual": {
+        "heading": "伝えるのは事実だけ",
+        "items": [
+          "最後に使った場所",
+          "ないと気づいた場所"
+        ],
+        "place": null,
+        "credit": "自作図解・教材提供キャラクター"
+      },
+      "from": 843,
+      "durationInFrames": 236,
+      "audio": "audio/route.wav",
+      "audioOffset": 6,
+      "voiceFrames": 216,
+      "captions": [
+        {
+          "text": "バス停で気づいても、",
+          "start": 6,
+          "end": 53
+        },
+        {
+          "text": "バスに忘れたとは限りません。",
+          "start": 53,
+          "end": 136
+        },
+        {
+          "text": "先生には、こう伝えます。",
+          "start": 136,
+          "end": 226
+        }
+      ],
+      "narration": "バス停で気づいても、バスに忘れたとは限りません。先生には、こう伝えます。",
+      "idx": 4,
+      "pose": "p4",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "report",
+      "type": "title",
+      "visual": {
+        "heading": "先生への連絡例",
+        "credit": "自作図解・教材提供キャラクター"
+      },
+      "from": 1079,
+      "durationInFrames": 317,
+      "audio": "audio/report.wav",
+      "audioOffset": 6,
+      "voiceFrames": 297,
+      "captions": [
+        {
+          "text": "最後に使ったのは教室です。",
+          "start": 6,
+          "end": 89
+        },
+        {
+          "text": "午後4時にバス停で、ないと気づきました。",
+          "start": 89,
+          "end": 195
+        },
+        {
+          "text": "画面をロックしたかは、覚えていません。",
+          "start": 195,
+          "end": 307
+        }
+      ],
+      "narration": "最後に使ったのは教室です。午後4時にバス停で、ないと気づきました。画面をロックしたかは、覚えていません。",
+      "idx": 5,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "rewind",
+      "type": "image",
+      "visual": {
+        "heading": "時間を戻してみよう",
+        "place": 2,
+        "credit": "AI生成背景・教材提供キャラクター",
+        "ai": true,
+        "src": "assets/places.png"
+      },
+      "from": 1396,
+      "durationInFrames": 248,
+      "audio": "audio/rewind.wav",
+      "audioOffset": 6,
+      "voiceFrames": 228,
+      "captions": [
+        {
+          "text": "では、下校前に時間を戻してみましょう。",
+          "start": 6,
+          "end": 117
+        },
+        {
+          "text": "忘れ物を防ぐ、小さな習慣があります。",
+          "start": 117,
+          "end": 238
+        }
+      ],
+      "narration": "では、下校前に時間を戻してみましょう。忘れ物を防ぐ、小さな習慣があります。",
+      "idx": 6,
+      "pose": "p2",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "pack",
+      "type": "steps",
+      "visual": {
+        "heading": "帰る前に確認",
+        "items": [
+          "持ち帰りのルール",
+          "かばんの中"
+        ],
+        "place": 2,
+        "credit": "AI生成背景・教材提供キャラクター",
+        "ai": true,
+        "src": "assets/places.png"
+      },
+      "from": 1644,
+      "durationInFrames": 287,
+      "audio": "audio/pack.wav",
+      "audioOffset": 6,
+      "voiceFrames": 267,
+      "captions": [
+        {
+          "text": "今日は持ち帰っていい日か、",
+          "start": 6,
+          "end": 61
+        },
+        {
+          "text": "学校のルールを確かめます。",
+          "start": 61,
+          "end": 140
+        },
+        {
+          "text": "教室を出る前に、端末を入れたか確認します。",
+          "start": 140,
+          "end": 277
+        }
+      ],
+      "narration": "今日は持ち帰っていい日か、学校のルールを確かめます。教室を出る前に、端末を入れたか確認します。",
+      "idx": 7,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q002"
+    },
+    {
+      "character": null,
+      "id": "family",
+      "type": "title",
+      "visual": {
+        "heading": "家族にも貸しません",
+        "credit": "自作図解・教材提供キャラクター"
+      },
+      "from": 1931,
+      "durationInFrames": 302,
+      "audio": "audio/family.wav",
+      "audioOffset": 6,
+      "voiceFrames": 282,
+      "captions": [
+        {
+          "text": "家で「ちょっと貸して」と言われても、",
+          "start": 6,
+          "end": 86
+        },
+        {
+          "text": "ログインしたままの端末は貸しません。",
+          "start": 86,
+          "end": 180
+        },
+        {
+          "text": "友達の写真や資料も見えてしまいます。",
+          "start": 180,
+          "end": 292
+        }
+      ],
+      "narration": "家で「ちょっと貸して」と言われても、ログインしたままの端末は貸しません。友達の写真や資料も見えてしまいます。",
+      "idx": 8,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q003"
+    },
+    {
+      "character": null,
+      "id": "library",
+      "type": "image",
+      "visual": {
+        "heading": "図書館で席を立つとき",
+        "place": 3,
+        "credit": "AI生成背景・教材提供キャラクター",
+        "ai": true,
+        "src": "assets/places.png"
+      },
+      "from": 2233,
+      "durationInFrames": 284,
+      "audio": "audio/library.wav",
+      "audioOffset": 6,
+      "voiceFrames": 264,
+      "captions": [
+        {
+          "text": "画面を暗くしただけでは、",
+          "start": 6,
+          "end": 63
+        },
+        {
+          "text": "ほかの人が操作できてしまいます。",
+          "start": 63,
+          "end": 149
+        },
+        {
+          "text": "席を離れるときは、ロックして持ち歩きます。",
+          "start": 149,
+          "end": 274
+        }
+      ],
+      "narration": "画面を暗くしただけでは、ほかの人が操作できてしまいます。席を離れるときは、ロックして持ち歩きます。",
+      "idx": 9,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q004"
+    },
+    {
+      "character": null,
+      "id": "wifi",
+      "type": "title",
+      "visual": {
+        "heading": "学校のWi-Fi",
+        "credit": "自作図解・教材提供キャラクター"
+      },
+      "from": 2517,
+      "durationInFrames": 306,
+      "audio": "audio/wifi.wav",
+      "audioOffset": 6,
+      "voiceFrames": 286,
+      "captions": [
+        {
+          "text": "自分のスマホを学校のWi-Fiにつなぐには、",
+          "start": 6,
+          "end": 98
+        },
+        {
+          "text": "学校の許可が必要です。",
+          "start": 98,
+          "end": 174
+        },
+        {
+          "text": "パスワードを知っていても、先に確認します。",
+          "start": 174,
+          "end": 296
+        }
+      ],
+      "narration": "自分のスマホを学校のWi-Fiにつなぐには、学校の許可が必要です。パスワードを知っていても、先に確認します。",
+      "idx": 10,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q005"
+    },
+    {
+      "character": null,
+      "id": "finish",
+      "type": "ending",
+      "visual": {
+        "heading": "なくしたら、\nすぐ連絡。",
+        "credit": "自作図解・教材提供キャラクター",
+        "cta": "家の人と学校に知らせよう"
+      },
+      "from": 2823,
+      "durationInFrames": 314,
+      "audio": "audio/finish.wav",
+      "audioOffset": 6,
+      "voiceFrames": 294,
+      "captions": [
+        {
+          "text": "タブレットには、友達の情報も入っています。",
+          "start": 6,
+          "end": 125
+        },
+        {
+          "text": "なくしたら、一人で探し続けず、",
+          "start": 125,
+          "end": 206
+        },
+        {
+          "text": "気づいたときに、すぐ知らせましょう。",
+          "start": 206,
+          "end": 304
+        }
+      ],
+      "narration": "タブレットには、友達の情報も入っています。なくしたら、一人で探し続けず、気づいたときに、すぐ知らせましょう。",
+      "idx": 11,
+      "pose": "p3",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 3137,
+  "seconds": 104.57,
+  "layout": "first",
+  "title": "第1章　端末の持ち帰り",
+  "thumb": {
+    "layout": "series",
+    "band": "ネットの安全教室",
+    "badge": "第1章",
+    "heading": "タブレットが\nない！",
+    "hook": "端末の持ち帰り",
+    "photo": "assets/04.png"
+  },
+  "objectives": [
+    {
+      "id": "Q001",
+      "evidence": "自分で探し続けず、すぐに学校が指定した連絡先に知らせます。"
+    },
+    {
+      "id": "Q002",
+      "evidence": "下校前に、端末の置き忘れと持ち帰りのルールを確認します。"
+    },
+    {
+      "id": "Q003",
+      "evidence": "友達の資料も見えてしまうので、ログインしたままの端末は家族にも貸しません。"
+    },
+    {
+      "id": "Q004",
+      "evidence": "席を離れるときは、画面を暗くするだけでなく、ロックして端末を持っていきます。"
+    },
+    {
+      "id": "Q005",
+      "evidence": "学校のWi-Fiに自分のスマホをつなぐには学校の許可が必要です。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "第1章　端末の持ち帰り",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/1",
+      "publisher": "ネットの安全教室",
+      "date": "2026-12-27",
+      "fact": "教材の場面・午後4時の連絡例と章末の学習内容。バス停での出来事は学習用の設定。"
+    },
+    {
+      "title": "教育情報セキュリティポリシーに関するガイドライン 第2編 5.2（19）",
+      "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf#page=78",
+      "publisher": "文部科学省",
+      "date": "2025-03",
+      "fact": "紛失防止、私物端末の校内ネットワーク接続の許可、離席時の画面ロック。"
+    },
+    {
+      "title": "同ガイドライン 第2編 4.5",
+      "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf#page=65",
+      "publisher": "文部科学省",
+      "date": "2025-03",
+      "fact": "学校の管理状況によっては遠隔ロックが可能。"
+    },
+    {
+      "title": "同ガイドライン 第2編 5.5（5）",
+      "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf#page=89",
+      "publisher": "文部科学省",
+      "date": "2025-03",
+      "fact": "家庭と連絡手順を確認しておくこと。"
+    },
+    {
+      "title": "学校設置者・学校・保護者等との間で確認・共有しておくことが望ましい主なポイント（別添3）",
+      "url": "https://www.mext.go.jp/content/20220303-mxt_shuukyo01-000020967_4.pdf",
+      "publisher": "文部科学省",
+      "date": "2022-03",
+      "fact": "持ち帰り、利用範囲や貸し借り、紛失時の連絡先を学校と家庭で確認。"
+    }
+  ],
+  "description": "バスを降りると、学校のタブレットがかばんにありません。先生への連絡例と、学校や家、図書館で自分と友達の情報を守る習慣を紹介します。"
+}

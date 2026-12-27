@@ -1,0 +1,493 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 132,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 452,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 460,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 786,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 794,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1151,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1159,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1487,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1495,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1831,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1839,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2180,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2154,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2200,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c07s01",
+      "type": "title",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "open",
+        "heading": "校外学習の写真",
+        "a": "顔を隠しても",
+        "b": "場所がわかる！",
+        "icon": "camera",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 136,
+      "audio": "audio/c07s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 116,
+      "captions": [
+        {
+          "text": "校外学習の写真に、スタンプをつけました。",
+          "start": 6,
+          "end": 126
+        }
+      ],
+      "narration": "校外学習の写真に、スタンプをつけました。",
+      "idx": 0,
+      "pose": "p8",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c07s02",
+      "type": "image",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "place",
+        "heading": "写真の背景に注目",
+        "a": "制服から学校が",
+        "b": "駅名から地域が",
+        "icon": "camera",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 136,
+      "durationInFrames": 320,
+      "audio": "audio/c07s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 300,
+      "captions": [
+        {
+          "text": "顔をスタンプで隠しても、",
+          "start": 6,
+          "end": 62
+        },
+        {
+          "text": "制服から学校が、駅名から通学する地域が、",
+          "start": 62,
+          "end": 177
+        },
+        {
+          "text": "わかることがあります。背景も見直します。",
+          "start": 177,
+          "end": 310
+        }
+      ],
+      "narration": "顔をスタンプで隠しても、制服から学校が、駅名から通学する地域が、わかることがあります。背景も見直します。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q031"
+    },
+    {
+      "character": null,
+      "id": "c07s03",
+      "type": "title",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "duo",
+        "heading": "撮影と公開は別",
+        "a": "撮る前に許可",
+        "b": "載せる前にも許可",
+        "icon": "camera",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 456,
+      "durationInFrames": 334,
+      "audio": "audio/c07s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 314,
+      "captions": [
+        {
+          "text": "部活で撮影を許してくれた友達も、",
+          "start": 6,
+          "end": 90
+        },
+        {
+          "text": "ネットに載せるのは嫌かもしれません。",
+          "start": 90,
+          "end": 178
+        },
+        {
+          "text": "誰に見せるかを伝えて、公開前にもう一度聞きます。",
+          "start": 178,
+          "end": 324
+        }
+      ],
+      "narration": "部活で撮影を許してくれた友達も、ネットに載せるのは嫌かもしれません。誰に見せるかを伝えて、公開前にもう一度聞きます。",
+      "idx": 2,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q032"
+    },
+    {
+      "character": null,
+      "id": "c07s04",
+      "type": "title",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "device",
+        "heading": "画面共有中の通知",
+        "a": "友達の名前やメッセージ",
+        "b": "資料だけを共有",
+        "icon": "phone",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 790,
+      "durationInFrames": 365,
+      "audio": "audio/c07s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 345,
+      "captions": [
+        {
+          "text": "発表中に届いた友達からのメッセージ。",
+          "start": 6,
+          "end": 109
+        },
+        {
+          "text": "画面全体を映していると、通知もみんなに見えます。",
+          "start": 109,
+          "end": 244
+        },
+        {
+          "text": "発表に必要な資料だけを映します。",
+          "start": 244,
+          "end": 355
+        }
+      ],
+      "narration": "発表中に届いた友達からのメッセージ。画面全体を映していると、通知もみんなに見えます。発表に必要な資料だけを映します。",
+      "idx": 3,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q033"
+    },
+    {
+      "character": null,
+      "id": "c07s05",
+      "type": "title",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "pair",
+        "heading": "生成AIに相談する前に",
+        "a": "架空の場面を使う",
+        "b": "実際の相談記録",
+        "icon": "ai",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1155,
+      "durationInFrames": 336,
+      "audio": "audio/c07s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 316,
+      "captions": [
+        {
+          "text": "名前を消しても、クラスと出席番号で、",
+          "start": 6,
+          "end": 101
+        },
+        {
+          "text": "誰のことかわかる場合があります。",
+          "start": 101,
+          "end": 184
+        },
+        {
+          "text": "実際の相談記録は生成AIに入力しません。",
+          "start": 184,
+          "end": 326
+        }
+      ],
+      "narration": "名前を消しても、クラスと出席番号で、誰のことかわかる場合があります。実際の相談記録は生成AIに入力しません。",
+      "idx": 4,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q034"
+    },
+    {
+      "character": null,
+      "id": "c07s06",
+      "type": "title",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "chat",
+        "heading": "架空の場面を作る",
+        "a": "登場人物は架空の人",
+        "b": "「発表の緊張をほぐす方法」",
+        "icon": "ai",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1491,
+      "durationInFrames": 344,
+      "audio": "audio/c07s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 324,
+      "captions": [
+        {
+          "text": "たとえば、友達の相談文を貼らずに、",
+          "start": 6,
+          "end": 93
+        },
+        {
+          "text": "架空の生徒が発表で緊張する場面を作ります。",
+          "start": 93,
+          "end": 219
+        },
+        {
+          "text": "学校で許可された使い方を守ります。",
+          "start": 219,
+          "end": 334
+        }
+      ],
+      "narration": "たとえば、友達の相談文を貼らずに、架空の生徒が発表で緊張する場面を作ります。学校で許可された使い方を守ります。",
+      "idx": 5,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c07s07",
+      "type": "title",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "alert",
+        "heading": "AIの答えを確かめる",
+        "a": "「明日は休校です」",
+        "b": "学校の正式な連絡を確認",
+        "icon": "school",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1835,
+      "durationInFrames": 349,
+      "audio": "audio/c07s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 329,
+      "captions": [
+        {
+          "text": "生成AIが「明日は休校です」と答えても、",
+          "start": 6,
+          "end": 122
+        },
+        {
+          "text": "間違っていることがあります。",
+          "start": 122,
+          "end": 191
+        },
+        {
+          "text": "広める前に、学校の正式な連絡を確認します。",
+          "start": 191,
+          "end": 339
+        }
+      ],
+      "narration": "生成AIが「明日は休校です」と答えても、間違っていることがあります。広める前に、学校の正式な連絡を確認します。",
+      "idx": 6,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q035"
+    },
+    {
+      "character": null,
+      "id": "c07s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 7,
+        "topic": "写真・個人情報・AI",
+        "kind": "finish",
+        "heading": "情報を守る習慣",
+        "a": "写るもの、送るもの",
+        "b": "元の情報も確認",
+        "icon": "camera",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "元の情報も確認"
+      },
+      "from": 2184,
+      "durationInFrames": 275,
+      "audio": "audio/c07s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 255,
+      "captions": [
+        {
+          "text": "写真のすみも、通知も、AIに送る文章も、",
+          "start": 6,
+          "end": 123
+        },
+        {
+          "text": "誰の情報が含まれるか、一度立ち止まって考えます。",
+          "start": 123,
+          "end": 265
+        }
+      ],
+      "narration": "写真のすみも、通知も、AIに送る文章も、誰の情報が含まれるか、一度立ち止まって考えます。",
+      "idx": 7,
+      "pose": "p3",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2459,
+  "seconds": 81.97,
+  "layout": "lesson",
+  "title": "第7章　写真・個人情報・AI",
+  "thumb": {
+    "chapter": 7,
+    "line1": "顔を隠しても",
+    "line2": "場所がわかる！",
+    "face": 8,
+    "topic": "写真・個人情報・AI"
+  },
+  "objectives": [
+    {
+      "id": "Q031",
+      "evidence": "顔をスタンプで隠しても、制服から学校が、駅名から通学する地域が分かるかもしれません。"
+    },
+    {
+      "id": "Q032",
+      "evidence": "友達が写るときは、撮影と公開の許可をそれぞれ本人に確認します。"
+    },
+    {
+      "id": "Q033",
+      "evidence": "画面全体を映すと、通知に友達の名前やメッセージが出るかもしれません。"
+    },
+    {
+      "id": "Q034",
+      "evidence": "名前を消しても、クラスと出席番号がそろえば誰か分かります。"
+    },
+    {
+      "id": "Q035",
+      "evidence": "AIが「明日は休校」と答えても、学校の正式な連絡で確かめます。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第7章「写真・個人情報・AI」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/7"
+    },
+    {
+      "title": "家庭と学校の確認事項・別添3",
+      "publisher": "関連資料 R05",
+      "url": "https://www.mext.go.jp/content/20220303-mxt_shuukyo01-000020967_4.pdf"
+    },
+    {
+      "title": "文科省｜e-learningと動画番号の対応表",
+      "publisher": "関連資料 R07",
+      "url": "https://www.mext.go.jp/moral/pdf/moral-e-learning.pdf#page=2"
+    },
+    {
+      "title": "文科省｜学校現場での生成AI",
+      "publisher": "関連資料 R09",
+      "url": "https://www.mext.go.jp/zyoukatsu/ai/index.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／情報の組合せ",
+      "publisher": "関連資料 C30",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/personaldata.html"
+    },
+    {
+      "title": "福岡市・中学校",
+      "publisher": "関連資料 C01",
+      "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2024/documents/1226kojinjouhounoryuusyutsunitsuite.pdf#page=1"
+    }
+  ],
+  "description": "校外学習の写真に残る手がかりから、画面共有や生成AIが扱う情報まで。公開前の確認と、情報の確かめ方を紹介します。"
+}

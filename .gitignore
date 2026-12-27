@@ -1,0 +1,10 @@
+node_modules/
+out/
+work/
+public/audio/custom/
+.env*
+.DS_Store
+*.log
+*.mp4
+*.zip
+.cache/

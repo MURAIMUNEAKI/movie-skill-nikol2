@@ -1,0 +1,498 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 154,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 162,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 496,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 504,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 893,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 901,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1218,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1226,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1531,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1899,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1907,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2213,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2187,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2233,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c06s01",
+      "type": "title",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "open",
+        "heading": "発表資料の共有",
+        "a": "班長だけに",
+        "b": "送ったのに！",
+        "icon": "cloud",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 158,
+      "audio": "audio/c06s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 138,
+      "captions": [
+        {
+          "text": "班長に送った資料を、別の班の人も読んでいました。",
+          "start": 6,
+          "end": 148
+        }
+      ],
+      "narration": "班長に送った資料を、別の班の人も読んでいました。",
+      "idx": 0,
+      "pose": "p4",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c06s02",
+      "type": "title",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "share",
+        "heading": "送った相手と開ける人",
+        "a": "送信先は班長だけ",
+        "b": "リンクを知る全員が開ける",
+        "icon": "cloud",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 158,
+      "durationInFrames": 342,
+      "audio": "audio/c06s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 322,
+      "captions": [
+        {
+          "text": "「リンクを知っている全員」という設定なら、",
+          "start": 6,
+          "end": 144
+        },
+        {
+          "text": "班長にだけ送っても、転送された人も開けます。",
+          "start": 144,
+          "end": 221
+        },
+        {
+          "text": "必要な人だけに共有を絞ります。",
+          "start": 221,
+          "end": 332
+        }
+      ],
+      "narration": "「リンクを知っている全員」という設定なら、班長にだけ送っても、転送された人も開けます。必要な人だけに共有を絞ります。",
+      "idx": 1,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q026"
+    },
+    {
+      "character": null,
+      "id": "c06s03",
+      "type": "title",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "device",
+        "heading": "同じ名字が二人",
+        "a": "名字だけで選ばない",
+        "b": "名前と宛先を確認",
+        "icon": "mail",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 500,
+      "durationInFrames": 397,
+      "audio": "audio/c06s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 377,
+      "captions": [
+        {
+          "text": "提出先の候補に、同じ名字の人が二人。",
+          "start": 6,
+          "end": 125
+        },
+        {
+          "text": "名字だけで選ぶと、別の人に届くかもしれません。",
+          "start": 125,
+          "end": 255
+        },
+        {
+          "text": "送る直前に、名前と宛先を見直します。",
+          "start": 255,
+          "end": 387
+        }
+      ],
+      "narration": "提出先の候補に、同じ名字の人が二人。名字だけで選ぶと、別の人に届くかもしれません。送る直前に、名前と宛先を見直します。",
+      "idx": 2,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q027"
+    },
+    {
+      "character": null,
+      "id": "c06s04",
+      "type": "title",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "duo",
+        "heading": "作成中と完成後",
+        "a": "班で作るときは編集",
+        "b": "読むだけなら閲覧",
+        "icon": "cloud",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 897,
+      "durationInFrames": 325,
+      "audio": "audio/c06s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 305,
+      "captions": [
+        {
+          "text": "班で一緒に直す間は、班員に編集を許可します。",
+          "start": 6,
+          "end": 143
+        },
+        {
+          "text": "完成した資料を読んでもらうだけなら、",
+          "start": 143,
+          "end": 226
+        },
+        {
+          "text": "書き換えができない閲覧にします。",
+          "start": 226,
+          "end": 315
+        }
+      ],
+      "narration": "班で一緒に直す間は、班員に編集を許可します。完成した資料を読んでもらうだけなら、書き換えができない閲覧にします。",
+      "idx": 3,
+      "pose": "p10",
+      "mouth": "",
+      "goal": "Q028"
+    },
+    {
+      "character": null,
+      "id": "c06s05",
+      "type": "title",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "alert",
+        "heading": "検索に成績表が出た",
+        "a": "先生用らしいファイル",
+        "b": "開かず先生にだけ報告",
+        "icon": "lock",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1222,
+      "durationInFrames": 313,
+      "audio": "audio/c06s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 293,
+      "captions": [
+        {
+          "text": "検索結果に、先生用らしい成績表が出ました。",
+          "start": 6,
+          "end": 139
+        },
+        {
+          "text": "中を開いて調べず、",
+          "start": 139,
+          "end": 195
+        },
+        {
+          "text": "見つけた場所を先生に個別に伝えます。",
+          "start": 195,
+          "end": 303
+        }
+      ],
+      "narration": "検索結果に、先生用らしい成績表が出ました。中を開いて調べず、見つけた場所を先生に個別に伝えます。",
+      "idx": 4,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q029"
+    },
+    {
+      "character": null,
+      "id": "c06s06",
+      "type": "image",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "photo",
+        "heading": "スクリーンに映ったら",
+        "a": "先生用のコード",
+        "b": "試さずに知らせる",
+        "icon": "card",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 1535,
+      "durationInFrames": 368,
+      "audio": "audio/c06s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 348,
+      "captions": [
+        {
+          "text": "今度は、教室のスクリーンに先生用のコードが。",
+          "start": 6,
+          "end": 128
+        },
+        {
+          "text": "見えたからといって、使う許可はありません。",
+          "start": 128,
+          "end": 237
+        },
+        {
+          "text": "一度も試さず、先生にだけ知らせます。",
+          "start": 237,
+          "end": 358
+        }
+      ],
+      "narration": "今度は、教室のスクリーンに先生用のコードが。見えたからといって、使う許可はありません。一度も試さず、先生にだけ知らせます。",
+      "idx": 5,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q030"
+    },
+    {
+      "character": null,
+      "id": "c06s07",
+      "type": "title",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "chat",
+        "heading": "報告のしかた",
+        "a": "授業の画面に映りました",
+        "b": "先生にだけお伝えします",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1903,
+      "durationInFrames": 314,
+      "audio": "audio/c06s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 294,
+      "captions": [
+        {
+          "text": "「授業の画面にコードが映っていました」",
+          "start": 6,
+          "end": 97
+        },
+        {
+          "text": "と、先生にそっと伝えます。",
+          "start": 97,
+          "end": 167
+        },
+        {
+          "text": "注意するつもりでも、友達に画像を送りません。",
+          "start": 167,
+          "end": 304
+        }
+      ],
+      "narration": "「授業の画面にコードが映っていました」と、先生にそっと伝えます。注意するつもりでも、友達に画像を送りません。",
+      "idx": 6,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c06s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 6,
+        "topic": "クラウド共有",
+        "kind": "finish",
+        "heading": "共有の前に",
+        "a": "宛先と共有範囲",
+        "b": "編集できる人も確認",
+        "icon": "cloud",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "編集できる人も確認"
+      },
+      "from": 2217,
+      "durationInFrames": 243,
+      "audio": "audio/c06s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 223,
+      "captions": [
+        {
+          "text": "送る相手、開ける人、編集できる人。",
+          "start": 6,
+          "end": 111
+        },
+        {
+          "text": "共有する前に、順番に確かめましょう。",
+          "start": 111,
+          "end": 233
+        }
+      ],
+      "narration": "送る相手、開ける人、編集できる人。共有する前に、順番に確かめましょう。",
+      "idx": 7,
+      "pose": "p3",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2460,
+  "seconds": 82,
+  "layout": "lesson",
+  "title": "第6章　クラウド共有",
+  "thumb": {
+    "chapter": 6,
+    "line1": "班長だけに",
+    "line2": "送ったのに！",
+    "face": 4,
+    "topic": "クラウド共有"
+  },
+  "objectives": [
+    {
+      "id": "Q026",
+      "evidence": "班長だけに送っても、「リンクを知っている全員」が開ける設定なら、転送先の人も読めることがあります。"
+    },
+    {
+      "id": "Q027",
+      "evidence": "送信前には、名字が同じ別の人を選んでいないか、宛先も見直します。"
+    },
+    {
+      "id": "Q028",
+      "evidence": "共同で作る班員には編集、完成版を見る人には閲覧を選びます。"
+    },
+    {
+      "id": "Q029",
+      "evidence": "成績表らしいファイルが検索に出たら、中身を調べずに見つけた場所を先生に個別に伝えます。"
+    },
+    {
+      "id": "Q030",
+      "evidence": "スクリーンに先生用のコードが映っても、試さず先生にだけ知らせます。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第6章「クラウド共有」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/6"
+    },
+    {
+      "title": "文部科学省｜ガイドライン公表ページ",
+      "publisher": "関連資料 R01",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1397369.htm"
+    },
+    {
+      "title": "第2編 4.5 pp.64–67",
+      "publisher": "関連資料 R03",
+      "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf#page=65"
+    },
+    {
+      "title": "Google公式｜ドライブの共有と権限",
+      "publisher": "関連資料 R13",
+      "url": "https://support.google.com/drive/answer/7166529?hl=ja"
+    },
+    {
+      "title": "東京都こたエール・相談例／学校文書",
+      "publisher": "関連資料 C05",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/security.html"
+    },
+    {
+      "title": "奈良市・中学校",
+      "publisher": "関連資料 C02",
+      "url": "https://www.city.nara.lg.jp/site/press-release/243529.html"
+    },
+    {
+      "title": "福岡市・中学校",
+      "publisher": "関連資料 C01",
+      "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2024/documents/1226kojinjouhounoryuusyutsunitsuite.pdf#page=1"
+    }
+  ],
+  "description": "班長だけに送った資料が、別の班からも見えていました。共有範囲と編集権限を使い分け、先生用の資料が見えたときの行動も学びます。"
+}

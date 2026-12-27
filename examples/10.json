@@ -1,0 +1,507 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 127,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 135,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 420,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 430,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 559,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 794,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 802,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1108,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1116,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1428,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1436,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1715,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2021,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1995,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2041,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c10s01",
+      "type": "title",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "open",
+        "heading": "届いたメッセージ",
+        "a": "いつも見る配信者から",
+        "b": "「内緒で会おう」",
+        "icon": "talk",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 131,
+      "audio": "audio/c10s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 111,
+      "captions": [
+        {
+          "text": "いつも見ている配信者から、「内緒で会おう」。",
+          "start": 6,
+          "end": 121
+        }
+      ],
+      "narration": "いつも見ている配信者から、「内緒で会おう」。",
+      "idx": 0,
+      "pose": "p11",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c10s02",
+      "type": "title",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "device",
+        "heading": "同じ年に聞こえる声",
+        "a": "声やプロフィールだけで",
+        "b": "年齢や身元はわからない",
+        "icon": "game",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 131,
+      "durationInFrames": 293,
+      "audio": "audio/c10s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 273,
+      "captions": [
+        {
+          "text": "長く一緒にゲームをして、同じ年に聞こえても、",
+          "start": 6,
+          "end": 116
+        },
+        {
+          "text": "声やプロフィールだけでは、",
+          "start": 116,
+          "end": 168
+        },
+        {
+          "text": "相手の本当の年齢や身元はわかりません。",
+          "start": 168,
+          "end": 283
+        }
+      ],
+      "narration": "長く一緒にゲームをして、同じ年に聞こえても、声やプロフィールだけでは、相手の本当の年齢や身元はわかりません。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q046"
+    },
+    {
+      "character": null,
+      "id": "c10s03",
+      "type": "steps",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "steps",
+        "heading": "「秘密で」「今すぐ」",
+        "a": "会う約束をしない",
+        "b": "やり取りを止めて相談",
+        "icon": "rescue",
+        "credit": "教材提供キャラクター・自作図解",
+        "items": [
+          "会う約束をしない",
+          "やり取りを止めて相談"
+        ]
+      },
+      "from": 424,
+      "durationInFrames": 374,
+      "audio": "audio/c10s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 354,
+      "captions": [
+        {
+          "text": "好きな配信者でも、会う約束はしません。",
+          "start": 6,
+          "end": 114
+        },
+        {
+          "text": "返信をやめ、信頼できる大人に話します。",
+          "start": 114,
+          "end": 236
+        },
+        {
+          "text": "断る理由を説明し続ける必要はありません。",
+          "start": 236,
+          "end": 364
+        }
+      ],
+      "narration": "好きな配信者でも、会う約束はしません。返信をやめ、信頼できる大人に話します。断る理由を説明し続ける必要はありません。",
+      "idx": 2,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q047"
+    },
+    {
+      "character": null,
+      "id": "c10s04",
+      "type": "title",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "alert",
+        "heading": "「写真を広める」と脅された",
+        "a": "写真もお金も渡さない",
+        "b": "すぐに大人に助けを求める",
+        "icon": "rescue",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 798,
+      "durationInFrames": 314,
+      "audio": "audio/c10s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 294,
+      "captions": [
+        {
+          "text": "写真を広めると脅されても、",
+          "start": 6,
+          "end": 71
+        },
+        {
+          "text": "写真もお金も追加で渡さず、大人に相談します。",
+          "start": 71,
+          "end": 204
+        },
+        {
+          "text": "悪いのは、脅している人です。",
+          "start": 204,
+          "end": 304
+        }
+      ],
+      "narration": "写真を広めると脅されても、写真もお金も追加で渡さず、大人に相談します。悪いのは、脅している人です。",
+      "idx": 3,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q048"
+    },
+    {
+      "character": null,
+      "id": "c10s05",
+      "type": "title",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "focus",
+        "heading": "友達の画像を守る",
+        "a": "保存も転送もしない",
+        "b": "相手のIDや日時を伝える",
+        "icon": "shield",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1112,
+      "durationInFrames": 320,
+      "audio": "audio/c10s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 300,
+      "captions": [
+        {
+          "text": "友達の性的な画像が届いたら、",
+          "start": 6,
+          "end": 82
+        },
+        {
+          "text": "相談のためでも保存や転送はしません。",
+          "start": 82,
+          "end": 186
+        },
+        {
+          "text": "相手のIDや日時などを大人に伝えます。",
+          "start": 186,
+          "end": 310
+        }
+      ],
+      "narration": "友達の性的な画像が届いたら、相談のためでも保存や転送はしません。相手のIDや日時などを大人に伝えます。",
+      "idx": 4,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q049"
+    },
+    {
+      "character": null,
+      "id": "c10s06",
+      "type": "title",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "chat",
+        "heading": "相談の最初のひと言",
+        "a": "ネットで怖いことがありました",
+        "b": "二人で話したいです",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1432,
+      "durationInFrames": 287,
+      "audio": "audio/c10s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 267,
+      "captions": [
+        {
+          "text": "「ネットで怖いことがありました。",
+          "start": 6,
+          "end": 80
+        },
+        {
+          "text": "二人で話したいです」。",
+          "start": 80,
+          "end": 149
+        },
+        {
+          "text": "言いづらいときは、この文を見せても大丈夫です。",
+          "start": 149,
+          "end": 277
+        }
+      ],
+      "narration": "「ネットで怖いことがありました。二人で話したいです」。言いづらいときは、この文を見せても大丈夫です。",
+      "idx": 5,
+      "pose": "p11",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c10s07",
+      "type": "image",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "photo",
+        "heading": "最初の相談で解決しなくても",
+        "a": "保健室の先生にも",
+        "b": "何度でも相談できる",
+        "icon": "rescue",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 1719,
+      "durationInFrames": 306,
+      "audio": "audio/c10s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 286,
+      "captions": [
+        {
+          "text": "最初の相談で解決しなければ、",
+          "start": 6,
+          "end": 82
+        },
+        {
+          "text": "保健室の先生やスクールカウンセラーなど、",
+          "start": 82,
+          "end": 172
+        },
+        {
+          "text": "別の信頼できる大人に何度でも相談できます。",
+          "start": 172,
+          "end": 296
+        }
+      ],
+      "narration": "最初の相談で解決しなければ、保健室の先生やスクールカウンセラーなど、別の信頼できる大人に何度でも相談できます。",
+      "idx": 6,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q050"
+    },
+    {
+      "character": null,
+      "id": "c10s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 10,
+        "topic": "危険な誘いと相談",
+        "kind": "finish",
+        "heading": "あなたの安全が最優先",
+        "a": "ひとりで抱えない",
+        "b": "今すぐ危険なら110番",
+        "icon": "rescue",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "今すぐ危険なら110番"
+      },
+      "from": 2025,
+      "durationInFrames": 290,
+      "audio": "audio/c10s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 270,
+      "captions": [
+        {
+          "text": "ひとりで抱え込まなくて大丈夫です。",
+          "start": 6,
+          "end": 96
+        },
+        {
+          "text": "今すぐ危険なときは、安全な場所から、",
+          "start": 96,
+          "end": 195
+        },
+        {
+          "text": "百十番に電話してください。",
+          "start": 195,
+          "end": 280
+        }
+      ],
+      "narration": "ひとりで抱え込まなくて大丈夫です。今すぐ危険なときは、安全な場所から、百十番に電話してください。",
+      "idx": 7,
+      "pose": "p2",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2315,
+  "seconds": 77.17,
+  "layout": "lesson",
+  "title": "第10章　危険な誘いと相談",
+  "thumb": {
+    "chapter": 10,
+    "line1": "「内緒で会おう」",
+    "line2": "ひとりで悩まない",
+    "face": 11,
+    "topic": "危険な誘いと相談"
+  },
+  "objectives": [
+    {
+      "id": "Q046",
+      "evidence": "長く一緒に遊んでいても、声やプロフィールだけでは相手の年齢や身元は分かりません。"
+    },
+    {
+      "id": "Q047",
+      "evidence": "いつも見ている配信者からでも、「秘密で」「今すぐ」と迫られたら、会う約束をせずにやり取りを止め、大人に相談します。"
+    },
+    {
+      "id": "Q048",
+      "evidence": "「写真を広める」と脅されても、追加の写真やお金を渡さないでください。"
+    },
+    {
+      "id": "Q049",
+      "evidence": "性的な画像は保存や転送をせず、相手のIDや日時など分かる範囲で大人に伝えます。"
+    },
+    {
+      "id": "Q050",
+      "evidence": "最初の相談で解決しなくても、別の信頼できる大人に何度でも話せます。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第10章「危険な誘いと相談」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/10"
+    },
+    {
+      "title": "家庭と学校の確認事項・別添3",
+      "publisher": "関連資料 R05",
+      "url": "https://www.mext.go.jp/content/20220303-mxt_shuukyo01-000020967_4.pdf"
+    },
+    {
+      "title": "文部科学省｜24時間子供SOSダイヤル",
+      "publisher": "関連資料 R14",
+      "url": "https://www.mext.go.jp/a_menu/h30gouu7/1407291.htm"
+    },
+    {
+      "title": "大阪府警｜110番と警察相談",
+      "publisher": "関連資料 R15",
+      "url": "https://www.police.pref.osaka.lg.jp/sodan/faq/others/chiiki/3338.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／配信者",
+      "publisher": "関連資料 C39",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/kouyuu.html"
+    },
+    {
+      "title": "警察庁・啓発例1",
+      "publisher": "関連資料 C43",
+      "url": "https://www.npa.go.jp/policy_area/no_cp/uploads/r4_m.pdf#page=1"
+    }
+  ],
+  "description": "ネットでの誘いや脅しに困ったときに、自分と友達を守る行動を紹介します。言葉にしづらいときに使える相談の一言もあります。"
+}

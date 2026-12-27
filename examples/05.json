@@ -1,0 +1,497 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 153,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 161,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 459,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 467,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 828,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1125,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1133,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1452,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1462,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1572,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1776,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1784,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2068,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2042,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2088,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c05s01",
+      "type": "title",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "open",
+        "heading": "調べ学習の途中で",
+        "a": "突然の警告音！",
+        "b": "「ウイルスを検出」",
+        "icon": "warning",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 157,
+      "audio": "audio/c05s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 137,
+      "captions": [
+        {
+          "text": "調べ学習の途中で、突然、大きな音が鳴りました。",
+          "start": 6,
+          "end": 147
+        }
+      ],
+      "narration": "調べ学習の途中で、突然、大きな音が鳴りました。",
+      "idx": 0,
+      "pose": "p11",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c05s02",
+      "type": "title",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "alert",
+        "heading": "警告を装ったわな",
+        "a": "「今すぐ電話してください」",
+        "b": "画面の番号にはかけない",
+        "icon": "warning",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 157,
+      "durationInFrames": 306,
+      "audio": "audio/c05s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 286,
+      "captions": [
+        {
+          "text": "大きな音や派手な文字で、",
+          "start": 6,
+          "end": 65
+        },
+        {
+          "text": "偽の窓口に電話させる手口があります。",
+          "start": 65,
+          "end": 166
+        },
+        {
+          "text": "画面の番号には電話せず、操作を止めます。",
+          "start": 166,
+          "end": 296
+        }
+      ],
+      "narration": "大きな音や派手な文字で、偽の窓口に電話させる手口があります。画面の番号には電話せず、操作を止めます。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q021"
+    },
+    {
+      "character": null,
+      "id": "c05s03",
+      "type": "title",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "device",
+        "heading": "「更新が必要」に注意",
+        "a": "メッセージから追加しない",
+        "b": "学校の手順で更新",
+        "icon": "phone",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 463,
+      "durationInFrames": 369,
+      "audio": "audio/c05s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 349,
+      "captions": [
+        {
+          "text": "続いて、更新に必要だと書かれたメッセージ。",
+          "start": 6,
+          "end": 126
+        },
+        {
+          "text": "そこからアプリを入れてはいけません。",
+          "start": 126,
+          "end": 218
+        },
+        {
+          "text": "学校のタブレットは、学校の手順で更新します。",
+          "start": 218,
+          "end": 359
+        }
+      ],
+      "narration": "続いて、更新に必要だと書かれたメッセージ。そこからアプリを入れてはいけません。学校のタブレットは、学校の手順で更新します。",
+      "idx": 2,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q022"
+    },
+    {
+      "character": null,
+      "id": "c05s04",
+      "type": "image",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "photo",
+        "heading": "授業のページが開けない",
+        "a": "フィルターはそのまま",
+        "b": "先生に相談する",
+        "icon": "school",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 832,
+      "durationInFrames": 297,
+      "audio": "audio/c05s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 277,
+      "captions": [
+        {
+          "text": "授業の資料がフィルターで開けないときも、",
+          "start": 6,
+          "end": 88
+        },
+        {
+          "text": "自分で解除しません。",
+          "start": 88,
+          "end": 186
+        },
+        {
+          "text": "先生に、見たいページと使う目的を伝えます。",
+          "start": 186,
+          "end": 287
+        }
+      ],
+      "narration": "授業の資料がフィルターで開けないときも、自分で解除しません。先生に、見たいページと使う目的を伝えます。",
+      "idx": 3,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q023"
+    },
+    {
+      "character": null,
+      "id": "c05s05",
+      "type": "title",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "focus",
+        "heading": "安全を守る更新",
+        "a": "ウイルス対策の更新が停止",
+        "b": "先生に知らせる",
+        "icon": "shield",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1129,
+      "durationInFrames": 327,
+      "audio": "audio/c05s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 307,
+      "captions": [
+        {
+          "text": "ウイルス対策の更新が途中で止まりました。",
+          "start": 6,
+          "end": 110
+        },
+        {
+          "text": "学校で管理している設定は自分で変えず、",
+          "start": 110,
+          "end": 209
+        },
+        {
+          "text": "更新が止まったことを先生に知らせます。",
+          "start": 209,
+          "end": 317
+        }
+      ],
+      "narration": "ウイルス対策の更新が途中で止まりました。学校で管理している設定は自分で変えず、更新が止まったことを先生に知らせます。",
+      "idx": 4,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q024"
+    },
+    {
+      "character": null,
+      "id": "c05s06",
+      "type": "steps",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "steps",
+        "heading": "勝手に動き始めたら",
+        "a": "操作を止める",
+        "b": "すぐに担任に伝える",
+        "icon": "warning",
+        "credit": "教材提供キャラクター・自作図解",
+        "items": [
+          "操作を止める",
+          "すぐに担任に伝える"
+        ]
+      },
+      "from": 1456,
+      "durationInFrames": 324,
+      "audio": "audio/c05s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 304,
+      "captions": [
+        {
+          "text": "触っていないのに画面が動き始めたら、",
+          "start": 6,
+          "end": 94
+        },
+        {
+          "text": "操作を止めて、すぐに担任に伝えます。",
+          "start": 94,
+          "end": 202
+        },
+        {
+          "text": "原因を自分で調べる必要はありません。",
+          "start": 202,
+          "end": 314
+        }
+      ],
+      "narration": "触っていないのに画面が動き始めたら、操作を止めて、すぐに担任に伝えます。原因を自分で調べる必要はありません。",
+      "idx": 5,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q025"
+    },
+    {
+      "character": null,
+      "id": "c05s07",
+      "type": "title",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "chat",
+        "heading": "先生への報告例",
+        "a": "検索中に警告が出ました",
+        "b": "今は操作をやめています",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1780,
+      "durationInFrames": 292,
+      "audio": "audio/c05s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 272,
+      "captions": [
+        {
+          "text": "「調べものをしていたら、警告が出ました。",
+          "start": 6,
+          "end": 107
+        },
+        {
+          "text": "今は操作をやめています」",
+          "start": 107,
+          "end": 167
+        },
+        {
+          "text": "このように、起きたことを順番に伝えます。",
+          "start": 167,
+          "end": 282
+        }
+      ],
+      "narration": "「調べものをしていたら、警告が出ました。今は操作をやめています」このように、起きたことを順番に伝えます。",
+      "idx": 6,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c05s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 5,
+        "topic": "アプリと警告",
+        "kind": "finish",
+        "heading": "トラブルに気づいたら",
+        "a": "あわてず手を止める",
+        "b": "すぐ先生へ",
+        "icon": "shield",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "すぐ先生へ"
+      },
+      "from": 2072,
+      "durationInFrames": 221,
+      "audio": "audio/c05s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 201,
+      "captions": [
+        {
+          "text": "電話をかけたり、アプリを入れたりする前に、",
+          "start": 6,
+          "end": 101
+        },
+        {
+          "text": "手を止めて、先生に相談しましょう。",
+          "start": 101,
+          "end": 211
+        }
+      ],
+      "narration": "電話をかけたり、アプリを入れたりする前に、手を止めて、先生に相談しましょう。",
+      "idx": 7,
+      "pose": "p3",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2293,
+  "seconds": 76.43,
+  "layout": "lesson",
+  "title": "第5章　アプリと警告",
+  "thumb": {
+    "chapter": 5,
+    "line1": "突然の警告音！",
+    "line2": "まず手を止める",
+    "face": 11,
+    "topic": "アプリと警告"
+  },
+  "objectives": [
+    {
+      "id": "Q021",
+      "evidence": "画面の番号には電話しません。"
+    },
+    {
+      "id": "Q022",
+      "evidence": "学校の端末では、メッセージから更新用アプリを入れず、学校の手順に従います。"
+    },
+    {
+      "id": "Q023",
+      "evidence": "調べたいページが開けないときも、フィルターを自分で解除せず先生に相談します。"
+    },
+    {
+      "id": "Q024",
+      "evidence": "ウイルス対策の更新が止まったら先生に知らせます。"
+    },
+    {
+      "id": "Q025",
+      "evidence": "勝手に動く、見慣れない警告が出るなどの異常があれば、操作を止めてすぐに担任に知らせます。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第5章「アプリと警告」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/5"
+    },
+    {
+      "title": "第2編 4.5 pp.64–67",
+      "publisher": "関連資料 R03",
+      "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf#page=65"
+    },
+    {
+      "title": "家庭と学校の確認事項・別添3",
+      "publisher": "関連資料 R05",
+      "url": "https://www.mext.go.jp/content/20220303-mxt_shuukyo01-000020967_4.pdf"
+    },
+    {
+      "title": "IPA｜偽警告対策",
+      "publisher": "関連資料 R12",
+      "url": "https://www.ipa.go.jp/security/anshin/measures/fakealert.html"
+    },
+    {
+      "title": "IPA・偽SMS",
+      "publisher": "関連資料 C14",
+      "url": "https://www.ipa.go.jp/security/anshin/attention/2021/mgdayori20211222.html"
+    }
+  ],
+  "description": "調べ学習の途中で大きな警告が出たら。画面に出た電話番号、アプリの更新、端末の異常への対応を、先生への報告例と一緒に紹介します。"
+}

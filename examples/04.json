@@ -1,0 +1,446 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 139,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 147,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 479,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 489,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 593,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 786,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1159,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1167,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1494,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1502,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1810,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1784,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 1830,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c04s01",
+      "type": "title",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "open",
+        "heading": "学校を名乗るメール",
+        "a": "「宿題が消える」",
+        "b": "届いたメール",
+        "icon": "mail",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 143,
+      "audio": "audio/c04s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 123,
+      "captions": [
+        {
+          "text": "「今日中にログインし直さないと、宿題が消えます」",
+          "start": 6,
+          "end": 133
+        }
+      ],
+      "narration": "「今日中にログインし直さないと、宿題が消えます」",
+      "idx": 0,
+      "pose": "p11",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c04s02",
+      "type": "title",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "device",
+        "heading": "見た目にだまされない",
+        "a": "学校のマーク ＋ 自然な文章",
+        "b": "どちらもまねできる",
+        "icon": "mail",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 143,
+      "durationInFrames": 340,
+      "audio": "audio/c04s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 320,
+      "captions": [
+        {
+          "text": "学校のマークがあって、日本語も自然です。",
+          "start": 6,
+          "end": 114
+        },
+        {
+          "text": "でも、どちらもまねできます。",
+          "start": 114,
+          "end": 199
+        },
+        {
+          "text": "偽サイトに誘って情報を取る手口があります。",
+          "start": 199,
+          "end": 330
+        }
+      ],
+      "narration": "学校のマークがあって、日本語も自然です。でも、どちらもまねできます。偽サイトに誘って情報を取る手口があります。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q016"
+    },
+    {
+      "character": null,
+      "id": "c04s03",
+      "type": "steps",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "steps",
+        "heading": "クラス全員に届いても",
+        "a": "メールのリンクは使わない",
+        "b": "学習アプリを自分で開く",
+        "icon": "school",
+        "credit": "教材提供キャラクター・自作図解",
+        "items": [
+          "メールのリンクは使わない",
+          "学習アプリを自分で開く"
+        ]
+      },
+      "from": 483,
+      "durationInFrames": 307,
+      "audio": "audio/c04s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 287,
+      "captions": [
+        {
+          "text": "同じ偽メールがクラス全員に届くこともあります。",
+          "start": 6,
+          "end": 126
+        },
+        {
+          "text": "メールのリンクは使わず、",
+          "start": 126,
+          "end": 185
+        },
+        {
+          "text": "いつもの学習アプリを開いて確かめます。",
+          "start": 185,
+          "end": 297
+        }
+      ],
+      "narration": "同じ偽メールがクラス全員に届くこともあります。メールのリンクは使わず、いつもの学習アプリを開いて確かめます。",
+      "idx": 2,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q019"
+    },
+    {
+      "character": null,
+      "id": "c04s04",
+      "type": "image",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "photo",
+        "heading": "荷物を待っている日",
+        "a": "再配達のSMS",
+        "b": "配送会社の公式アプリへ",
+        "icon": "parcel",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 790,
+      "durationInFrames": 373,
+      "audio": "audio/c04s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 353,
+      "captions": [
+        {
+          "text": "楽しみにしていた荷物が届く日。",
+          "start": 6,
+          "end": 97
+        },
+        {
+          "text": "再配達のSMSが来ても、リンクは押しません。",
+          "start": 97,
+          "end": 229
+        },
+        {
+          "text": "配送会社の公式アプリで状況を確かめます。",
+          "start": 229,
+          "end": 363
+        }
+      ],
+      "narration": "楽しみにしていた荷物が届く日。再配達のSMSが来ても、リンクは押しません。配送会社の公式アプリで状況を確かめます。",
+      "idx": 3,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q017"
+    },
+    {
+      "character": null,
+      "id": "c04s05",
+      "type": "title",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "alert",
+        "heading": "QRコードの先でも",
+        "a": "突然のパスワード入力画面",
+        "b": "入力せず先生に確認",
+        "icon": "card",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1163,
+      "durationInFrames": 335,
+      "audio": "audio/c04s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 315,
+      "captions": [
+        {
+          "text": "QRコードからも、偽サイトに進むことがあります。",
+          "start": 6,
+          "end": 132
+        },
+        {
+          "text": "急に学校のパスワードを求められたら、",
+          "start": 132,
+          "end": 249
+        },
+        {
+          "text": "入力せず、先生に確認します。",
+          "start": 249,
+          "end": 325
+        }
+      ],
+      "narration": "QRコードからも、偽サイトに進むことがあります。急に学校のパスワードを求められたら、入力せず、先生に確認します。",
+      "idx": 4,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q018"
+    },
+    {
+      "character": null,
+      "id": "c04s06",
+      "type": "title",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "chat",
+        "heading": "入力してしまったら",
+        "a": "パスワードを入力しました",
+        "b": "すぐに先生へ",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1498,
+      "durationInFrames": 316,
+      "audio": "audio/c04s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 296,
+      "captions": [
+        {
+          "text": "偽サイトに学校のパスワードを入れてしまったら、",
+          "start": 6,
+          "end": 103
+        },
+        {
+          "text": "すぐに先生に伝えます。",
+          "start": 103,
+          "end": 174
+        },
+        {
+          "text": "学校の手順に従ってパスワードを変更します。",
+          "start": 174,
+          "end": 306
+        }
+      ],
+      "narration": "偽サイトに学校のパスワードを入れてしまったら、すぐに先生に伝えます。学校の手順に従ってパスワードを変更します。",
+      "idx": 5,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q020"
+    },
+    {
+      "character": null,
+      "id": "c04s07",
+      "type": "ending",
+      "visual": {
+        "chapter": 4,
+        "topic": "偽サイトと詐欺",
+        "kind": "finish",
+        "heading": "いつもの入口へ",
+        "a": "急ぐときほど立ち止まる",
+        "b": "公式アプリで確認",
+        "icon": "shield",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "公式アプリで確認"
+      },
+      "from": 1814,
+      "durationInFrames": 258,
+      "audio": "audio/c04s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 238,
+      "captions": [
+        {
+          "text": "急がされるときほど、一度立ち止まります。",
+          "start": 6,
+          "end": 110
+        },
+        {
+          "text": "メッセージを離れて、いつもの入口から確かめます。",
+          "start": 110,
+          "end": 248
+        }
+      ],
+      "narration": "急がされるときほど、一度立ち止まります。メッセージを離れて、いつもの入口から確かめます。",
+      "idx": 6,
+      "pose": "p3",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2072,
+  "seconds": 69.07,
+  "layout": "lesson",
+  "title": "第4章　偽サイトと詐欺",
+  "thumb": {
+    "chapter": 4,
+    "line1": "「宿題が消える」",
+    "line2": "そのメールに注意",
+    "face": 4,
+    "topic": "偽サイトと詐欺"
+  },
+  "objectives": [
+    {
+      "id": "Q016",
+      "evidence": "学校のマークや自然な文章もまねできます。"
+    },
+    {
+      "id": "Q017",
+      "evidence": "荷物を待っている日に再配達のSMSが届いても、配送会社の公式アプリで確認します。"
+    },
+    {
+      "id": "Q018",
+      "evidence": "突然パスワードを求められたら、入力せず先生に確認します。"
+    },
+    {
+      "id": "Q019",
+      "evidence": "クラス全員に同じメールが届いても、リンクは使わず、いつもの学習アプリを自分で開いてお知らせを確かめます。"
+    },
+    {
+      "id": "Q020",
+      "evidence": "学校のパスワードを入力してしまったら、すぐに先生に伝え、学校の手順で変更します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第4章「偽サイトと詐欺」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/4"
+    },
+    {
+      "title": "IPA掲載｜サイバーセキュリティ授業の手引き",
+      "publisher": "関連資料 R11",
+      "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2022/ngi93u0000002k76-att/000102959.pdf"
+    },
+    {
+      "title": "IPA｜偽警告対策",
+      "publisher": "関連資料 R12",
+      "url": "https://www.ipa.go.jp/security/anshin/measures/fakealert.html"
+    },
+    {
+      "title": "IPA・偽SMS",
+      "publisher": "関連資料 C14",
+      "url": "https://www.ipa.go.jp/security/anshin/attention/2021/mgdayori20211222.html"
+    },
+    {
+      "title": "IPA・投票依頼",
+      "publisher": "関連資料 C10",
+      "url": "https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html"
+    }
+  ],
+  "description": "学校からのように見えるメールや再配達の通知。リンクを押す前の確認と、パスワードを入れてしまった後の行動を学びます。"
+}

@@ -1,0 +1,496 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 173,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 181,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 531,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 539,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 873,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 881,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1117,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1125,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1373,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1381,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1695,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1703,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2003,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1977,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2023,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c02s01",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "open",
+        "heading": "写真のすみに",
+        "a": "集合写真に",
+        "b": "合い鍵が！",
+        "icon": "camera",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 177,
+      "audio": "audio/c02s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 157,
+      "captions": [
+        {
+          "text": "班の集合写真。机のすみに、小さなカードが！",
+          "start": 6,
+          "end": 167
+        }
+      ],
+      "narration": "班の集合写真。机のすみに、小さなカードが！",
+      "idx": 0,
+      "pose": "p4",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c02s02",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "focus",
+        "heading": "写真のすみまで確認",
+        "a": "ログイン用のQRコード",
+        "b": "写さない",
+        "icon": "card",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 177,
+      "durationInFrames": 358,
+      "audio": "audio/c02s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 338,
+      "captions": [
+        {
+          "text": "学校のログイン用のQRコードです。",
+          "start": 6,
+          "end": 104
+        },
+        {
+          "text": "読み取ると、あなたとして入れることがあります。",
+          "start": 104,
+          "end": 250
+        },
+        {
+          "text": "送る前に、机や後ろの画面も見直します。",
+          "start": 250,
+          "end": 348
+        }
+      ],
+      "narration": "学校のログイン用のQRコードです。読み取ると、あなたとして入れることがあります。送る前に、机や後ろの画面も見直します。",
+      "idx": 1,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q006"
+    },
+    {
+      "character": null,
+      "id": "c02s03",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "chat",
+        "heading": "送ったあとに気づいたら",
+        "a": "班のチャットに送りました",
+        "b": "カードも写っています",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 535,
+      "durationInFrames": 342,
+      "audio": "audio/c02s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 322,
+      "captions": [
+        {
+          "text": "送信を取り消しても、コピーが残ることがあります。",
+          "start": 6,
+          "end": 128
+        },
+        {
+          "text": "いつ、誰に送ったかを先生に伝え、",
+          "start": 128,
+          "end": 224
+        },
+        {
+          "text": "カードを替える必要があるか相談します。",
+          "start": 224,
+          "end": 332
+        }
+      ],
+      "narration": "送信を取り消しても、コピーが残ることがあります。いつ、誰に送ったかを先生に伝え、カードを替える必要があるか相談します。",
+      "idx": 2,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c02s04",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "pair",
+        "heading": "先生への相談メール",
+        "a": "エラーの内容",
+        "b": "パスワード",
+        "icon": "mail",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 877,
+      "durationInFrames": 244,
+      "audio": "audio/c02s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 224,
+      "captions": [
+        {
+          "text": "ログインできないときは、",
+          "start": 6,
+          "end": 54
+        },
+        {
+          "text": "先生にエラーの内容を伝えます。",
+          "start": 54,
+          "end": 144
+        },
+        {
+          "text": "メールにパスワードは書きません。",
+          "start": 144,
+          "end": 234
+        }
+      ],
+      "narration": "ログインできないときは、先生にエラーの内容を伝えます。メールにパスワードは書きません。",
+      "idx": 3,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q007"
+    },
+    {
+      "character": null,
+      "id": "c02s05",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "device",
+        "heading": "公開情報はヒントになる",
+        "a": "ニックネーム ＋ 誕生日",
+        "b": "推測されやすい",
+        "icon": "lock",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1121,
+      "durationInFrames": 256,
+      "audio": "audio/c02s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 236,
+      "captions": [
+        {
+          "text": "ニックネームと誕生日を組み合わせても、",
+          "start": 6,
+          "end": 87
+        },
+        {
+          "text": "プロフィールで公開していれば、",
+          "start": 87,
+          "end": 145
+        },
+        {
+          "text": "ほかの人にも推測されてしまいます。",
+          "start": 145,
+          "end": 246
+        }
+      ],
+      "narration": "ニックネームと誕生日を組み合わせても、プロフィールで公開していれば、ほかの人にも推測されてしまいます。",
+      "idx": 4,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q008"
+    },
+    {
+      "character": null,
+      "id": "c02s06",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "duo",
+        "heading": "使い回しを防ぐ",
+        "a": "学校のアカウント",
+        "b": "ゲームのアカウント",
+        "icon": "school",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1377,
+      "durationInFrames": 322,
+      "audio": "audio/c02s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 302,
+      "captions": [
+        {
+          "text": "学校とゲームでは、長くて推測しにくい、",
+          "start": 6,
+          "end": 105
+        },
+        {
+          "text": "別々のパスワードを使います。",
+          "start": 105,
+          "end": 185
+        },
+        {
+          "text": "片方で漏れても、もう片方を守るためです。",
+          "start": 185,
+          "end": 312
+        }
+      ],
+      "narration": "学校とゲームでは、長くて推測しにくい、別々のパスワードを使います。片方で漏れても、もう片方を守るためです。",
+      "idx": 5,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q009"
+    },
+    {
+      "character": null,
+      "id": "c02s07",
+      "type": "title",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "alert",
+        "heading": "二段階認証の通知",
+        "a": "心当たりのないログイン",
+        "b": "承認を拒否",
+        "icon": "phone",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1699,
+      "durationInFrames": 308,
+      "audio": "audio/c02s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 288,
+      "captions": [
+        {
+          "text": "自分はログインしていないのに、",
+          "start": 6,
+          "end": 68
+        },
+        {
+          "text": "スマホに承認を求める通知が届きました。",
+          "start": 68,
+          "end": 172
+        },
+        {
+          "text": "ほかの人の操作かもしれないので、拒否します。",
+          "start": 172,
+          "end": 298
+        }
+      ],
+      "narration": "自分はログインしていないのに、スマホに承認を求める通知が届きました。ほかの人の操作かもしれないので、拒否します。",
+      "idx": 6,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q010"
+    },
+    {
+      "character": null,
+      "id": "c02s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 2,
+        "topic": "パスワードと認証",
+        "kind": "finish",
+        "heading": "自分の合い鍵",
+        "a": "見せない、使い回さない",
+        "b": "迷ったら先生に相談",
+        "icon": "lock",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "迷ったら先生に相談"
+      },
+      "from": 2007,
+      "durationInFrames": 283,
+      "audio": "audio/c02s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 263,
+      "captions": [
+        {
+          "text": "ログイン用のカードもパスワードも、",
+          "start": 6,
+          "end": 76
+        },
+        {
+          "text": "自分だけの合い鍵です。",
+          "start": 76,
+          "end": 140
+        },
+        {
+          "text": "見られたかもしれないときは、先生に相談します。",
+          "start": 140,
+          "end": 273
+        }
+      ],
+      "narration": "ログイン用のカードもパスワードも、自分だけの合い鍵です。見られたかもしれないときは、先生に相談します。",
+      "idx": 7,
+      "pose": "p3",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2290,
+  "seconds": 76.33,
+  "layout": "lesson",
+  "title": "第2章　パスワードと認証",
+  "thumb": {
+    "chapter": 2,
+    "line1": "写真のすみに",
+    "line2": "合い鍵が！",
+    "face": 4,
+    "topic": "パスワードと認証"
+  },
+  "objectives": [
+    {
+      "id": "Q006",
+      "evidence": "ログイン用のQRコードが写らないよう、写真を送る前に机の上や後ろの画面も見直します。"
+    },
+    {
+      "id": "Q007",
+      "evidence": "ログインできずに先生に質問するときも、メールにはエラーの内容だけを書き、パスワードは書きません。"
+    },
+    {
+      "id": "Q008",
+      "evidence": "ニックネームや公開した誕生日は、ほかの人も推測できます。"
+    },
+    {
+      "id": "Q009",
+      "evidence": "長くて推測しにくいパスワードを、ゲームと学校で別々に使います。"
+    },
+    {
+      "id": "Q010",
+      "evidence": "二段階認証で、自分がログインしていないのに承認を求められたら拒否します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第2章「パスワードと認証」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/2"
+    },
+    {
+      "title": "第2編 5.2（19）解説 p.83",
+      "publisher": "関連資料 R02",
+      "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf#page=83"
+    },
+    {
+      "title": "IPA掲載｜サイバーセキュリティ授業の手引き",
+      "publisher": "関連資料 R11",
+      "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2022/ngi93u0000002k76-att/000102959.pdf"
+    },
+    {
+      "title": "東京都こたエール・相談例／ゲーム",
+      "publisher": "関連資料 C09",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/security.html"
+    },
+    {
+      "title": "IPA・投票依頼",
+      "publisher": "関連資料 C10",
+      "url": "https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html"
+    }
+  ],
+  "description": "集合写真のすみに写ったログイン用のカード。パスワードや承認通知まで、自分のアカウントを守る習慣を紹介します。"
+}

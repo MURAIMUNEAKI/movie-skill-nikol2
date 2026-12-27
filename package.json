@@ -1,0 +1,29 @@
+{
+  "name": "movie-skill-nikol2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "にこる２動画 | キャラクターと図解で学ぶ横長の日本語教材",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/movie.mjs check",
+    "preview": "node scripts/movie.mjs preview",
+    "render": "node scripts/movie.mjs render",
+    "draft": "node scripts/movie.mjs draft",
+    "init": "node scripts/movie.mjs init",
+    "voice": "node scripts/movie.mjs voice",
+    "studio": "remotion studio src/index.jsx",
+    "installSkill": "node scripts/install.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "msedge-tts": "2.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  }
+}

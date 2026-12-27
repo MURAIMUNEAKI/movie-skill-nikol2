@@ -1,0 +1,502 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 130,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 138,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 451,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 459,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 816,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1108,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1116,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1427,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1437,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1591,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1867,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1875,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2185,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2159,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2205,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c03s01",
+      "type": "title",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "open",
+        "heading": "友達からの依頼",
+        "a": "友達からの",
+        "b": "「投票して」",
+        "icon": "talk",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 134,
+      "audio": "audio/c03s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 114,
+      "captions": [
+        {
+          "text": "友達から、大会の投票を頼まれました。",
+          "start": 6,
+          "end": 124
+        }
+      ],
+      "narration": "友達から、大会の投票を頼まれました。",
+      "idx": 0,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c03s02",
+      "type": "title",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "chat",
+        "heading": "いつものアイコンでも",
+        "a": "昨日の会話も残っている",
+        "b": "本人とは限らない",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 134,
+      "durationInFrames": 321,
+      "audio": "audio/c03s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 301,
+      "captions": [
+        {
+          "text": "アイコンも昨日の会話も、いつも通り。",
+          "start": 6,
+          "end": 109
+        },
+        {
+          "text": "でも、アカウントが乗っ取られていたら、",
+          "start": 109,
+          "end": 196
+        },
+        {
+          "text": "今、書いているのは別の人かもしれません。",
+          "start": 196,
+          "end": 311
+        }
+      ],
+      "narration": "アイコンも昨日の会話も、いつも通り。でも、アカウントが乗っ取られていたら、今、書いているのは別の人かもしれません。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q011"
+    },
+    {
+      "character": null,
+      "id": "c03s03",
+      "type": "title",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "alert",
+        "heading": "届いた数字の正体",
+        "a": "「今届いた数字を送って」",
+        "b": "認証コードは渡さない",
+        "icon": "lock",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 455,
+      "durationInFrames": 365,
+      "audio": "audio/c03s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 345,
+      "captions": [
+        {
+          "text": "「投票のために、今届いた数字を送って」",
+          "start": 6,
+          "end": 102
+        },
+        {
+          "text": "その数字は自分のログイン用の認証コードです。",
+          "start": 102,
+          "end": 223
+        },
+        {
+          "text": "友達にも、数字や画面の写真を送りません。",
+          "start": 223,
+          "end": 355
+        }
+      ],
+      "narration": "「投票のために、今届いた数字を送って」その数字は自分のログイン用の認証コードです。友達にも、数字や画面の写真を送りません。",
+      "idx": 2,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q012"
+    },
+    {
+      "character": null,
+      "id": "c03s04",
+      "type": "image",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "photo",
+        "heading": "別の方法で確かめる",
+        "a": "同じチャットを離れて",
+        "b": "直接話す",
+        "icon": "talk",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 820,
+      "durationInFrames": 292,
+      "audio": "audio/c03s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 272,
+      "captions": [
+        {
+          "text": "同じチャットで聞き返すと、",
+          "start": 6,
+          "end": 63
+        },
+        {
+          "text": "乗っ取った人が返事をするかもしれません。",
+          "start": 63,
+          "end": 161
+        },
+        {
+          "text": "学校で会ったときに、直接確かめます。",
+          "start": 161,
+          "end": 282
+        }
+      ],
+      "narration": "同じチャットで聞き返すと、乗っ取った人が返事をするかもしれません。学校で会ったときに、直接確かめます。",
+      "idx": 3,
+      "pose": "p2",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c03s05",
+      "type": "title",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "device",
+        "heading": "再設定のリンクも秘密",
+        "a": "「取り戻してあげる」",
+        "b": "リンクを転送しない",
+        "icon": "mail",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1112,
+      "durationInFrames": 319,
+      "audio": "audio/c03s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 299,
+      "captions": [
+        {
+          "text": "知らない人から、助けると言われても、",
+          "start": 6,
+          "end": 88
+        },
+        {
+          "text": "パスワードを再設定するリンクは渡しません。",
+          "start": 88,
+          "end": 195
+        },
+        {
+          "text": "他人がパスワードを変えられるおそれがあります。",
+          "start": 195,
+          "end": 309
+        }
+      ],
+      "narration": "知らない人から、助けると言われても、パスワードを再設定するリンクは渡しません。他人がパスワードを変えられるおそれがあります。",
+      "idx": 4,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q015"
+    },
+    {
+      "character": null,
+      "id": "c03s06",
+      "type": "steps",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "steps",
+        "heading": "勝手に送信されていたら",
+        "a": "削除だけでは解決しない",
+        "b": "先生や公式窓口へ",
+        "icon": "shield",
+        "credit": "教材提供キャラクター・自作図解",
+        "items": [
+          "削除だけでは解決しない",
+          "先生や公式窓口へ"
+        ]
+      },
+      "from": 1431,
+      "durationInFrames": 440,
+      "audio": "audio/c03s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 420,
+      "captions": [
+        {
+          "text": "自分のSNSから、知らないメッセージが送られた。",
+          "start": 6,
+          "end": 171
+        },
+        {
+          "text": "消すだけでは、相手がまだ操作できるかも。",
+          "start": 171,
+          "end": 278
+        },
+        {
+          "text": "家の人と公式の窓口へ。学校用なら先生に伝えます。",
+          "start": 278,
+          "end": 430
+        }
+      ],
+      "narration": "自分のSNSから、知らないメッセージが送られた。消すだけでは、相手がまだ操作できるかも。家の人と公式の窓口へ。学校用なら先生に伝えます。",
+      "idx": 5,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q013"
+    },
+    {
+      "character": null,
+      "id": "c03s07",
+      "type": "title",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "chat",
+        "heading": "友達にも知らせる",
+        "a": "別の連絡手段で",
+        "b": "私からのリンクを開かないで",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1871,
+      "durationInFrames": 318,
+      "audio": "audio/c03s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 298,
+      "captions": [
+        {
+          "text": "友達には、前から知っている電話番号など、",
+          "start": 6,
+          "end": 110
+        },
+        {
+          "text": "別の手段で連絡します。",
+          "start": 110,
+          "end": 181
+        },
+        {
+          "text": "「私からのリンクを開かないで」と伝えましょう。",
+          "start": 181,
+          "end": 308
+        }
+      ],
+      "narration": "友達には、前から知っている電話番号など、別の手段で連絡します。「私からのリンクを開かないで」と伝えましょう。",
+      "idx": 6,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q014"
+    },
+    {
+      "character": null,
+      "id": "c03s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 3,
+        "topic": "乗っ取りを防ぐ",
+        "kind": "finish",
+        "heading": "自分も友達も守る",
+        "a": "コードは渡さない",
+        "b": "確認は別の方法で",
+        "icon": "shield",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "確認は別の方法で"
+      },
+      "from": 2189,
+      "durationInFrames": 211,
+      "audio": "audio/c03s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 191,
+      "captions": [
+        {
+          "text": "親しい人からのお願いでも、",
+          "start": 6,
+          "end": 65
+        },
+        {
+          "text": "認証コードは渡さず、別の方法で確かめます。",
+          "start": 65,
+          "end": 201
+        }
+      ],
+      "narration": "親しい人からのお願いでも、認証コードは渡さず、別の方法で確かめます。",
+      "idx": 7,
+      "pose": "p2",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2400,
+  "seconds": 80,
+  "layout": "lesson",
+  "title": "第3章　乗っ取りを防ぐ",
+  "thumb": {
+    "chapter": 3,
+    "line1": "友達からの",
+    "line2": "「投票して」",
+    "face": 7,
+    "topic": "乗っ取りを防ぐ"
+  },
+  "objectives": [
+    {
+      "id": "Q011",
+      "evidence": "アイコンも過去の会話も残るため、見た目だけでは気づけません。"
+    },
+    {
+      "id": "Q012",
+      "evidence": "投票を頼まれても、認証コードやその画面の写真は送りません。"
+    },
+    {
+      "id": "Q013",
+      "evidence": "自分が送っていないメッセージを消しても、他人が操作できる状態は続くかもしれません。"
+    },
+    {
+      "id": "Q014",
+      "evidence": "友達には別の連絡手段で「私からのリンクを開かないで」と伝えます。"
+    },
+    {
+      "id": "Q015",
+      "evidence": "パスワードの再設定用リンクも、他人に渡すとアカウントを奪われるおそれがあります。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第3章「乗っ取りを防ぐ」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/3"
+    },
+    {
+      "title": "IPA掲載｜サイバーセキュリティ授業の手引き",
+      "publisher": "関連資料 R11",
+      "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2022/ngi93u0000002k76-att/000102959.pdf"
+    },
+    {
+      "title": "大阪府警｜110番と警察相談",
+      "publisher": "関連資料 R15",
+      "url": "https://www.police.pref.osaka.lg.jp/sodan/faq/others/chiiki/3338.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／なりすまし",
+      "publisher": "関連資料 C08",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/security.html"
+    },
+    {
+      "title": "IPA・投票依頼",
+      "publisher": "関連資料 C10",
+      "url": "https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html"
+    },
+    {
+      "title": "IPA・LINE",
+      "publisher": "関連資料 C11",
+      "url": "https://www.ipa.go.jp/security/anshin/reports/2026q2outline.html"
+    }
+  ],
+  "description": "いつもの友達から届いた投票のお願い。認証コードを守る方法と、乗っ取りに気づいたときの対応を紹介します。"
+}

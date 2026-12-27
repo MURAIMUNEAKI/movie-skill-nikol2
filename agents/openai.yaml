@@ -1,0 +1,4 @@
+interface:
+  display_name: "にこる２動画"
+  short_description: "教材の要点を、キャラクターと動く図解で伝える横長の日本語動画を作る"
+  default_prompt: "$nikol2-video で教材の要点を整理し、横長の解説動画、字幕、サムネイルと教材照合表を作ってください。"

@@ -1,0 +1,507 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 156,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 164,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 497,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 505,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 876,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 884,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1181,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1191,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1311,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1531,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1868,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1876,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 2145,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 2119,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 2165,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c08s01",
+      "type": "title",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "open",
+        "heading": "ゲームのショップ",
+        "a": "無料のゲームで",
+        "b": "アイテムを発見！",
+        "icon": "game",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 160,
+      "audio": "audio/c08s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 140,
+      "captions": [
+        {
+          "text": "無料で始めたゲームに、新しい衣装が登場しました。",
+          "start": 6,
+          "end": 150
+        }
+      ],
+      "narration": "無料で始めたゲームに、新しい衣装が登場しました。",
+      "idx": 0,
+      "pose": "p9",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c08s02",
+      "type": "title",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "device",
+        "heading": "ゲームは無料でも",
+        "a": "衣装の値段は150コイン",
+        "b": "有料のアイテムもある",
+        "icon": "game",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 160,
+      "durationInFrames": 341,
+      "audio": "audio/c08s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 321,
+      "captions": [
+        {
+          "text": "ゲームが無料でも、有料のアイテムがあります。",
+          "start": 6,
+          "end": 116
+        },
+        {
+          "text": "例えば、500コインが千円なら、",
+          "start": 116,
+          "end": 230
+        },
+        {
+          "text": "この衣装、150コインで、300円です。",
+          "start": 230,
+          "end": 331
+        }
+      ],
+      "narration": "ゲームが無料でも、有料のアイテムがあります。例えば、500コインが千円なら、この衣装、150コインで、300円です。",
+      "idx": 1,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q036"
+    },
+    {
+      "character": null,
+      "id": "c08s03",
+      "type": "title",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "math",
+        "heading": "毎日買った場合の合計",
+        "a": "300円 × 30日",
+        "b": "合計 9,000円",
+        "icon": "game",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 501,
+      "durationInFrames": 379,
+      "audio": "audio/c08s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 359,
+      "captions": [
+        {
+          "text": "一日300円ずつ、毎日買ったとします。",
+          "start": 6,
+          "end": 124
+        },
+        {
+          "text": "30日間では、合計9,000円です。",
+          "start": 124,
+          "end": 244
+        },
+        {
+          "text": "買う前に、日本円で合計を考えましょう。",
+          "start": 244,
+          "end": 369
+        }
+      ],
+      "narration": "一日300円ずつ、毎日買ったとします。30日間では、合計9,000円です。買う前に、日本円で合計を考えましょう。",
+      "idx": 2,
+      "pose": "p2",
+      "mouth": "",
+      "goal": "Q037"
+    },
+    {
+      "character": null,
+      "id": "c08s04",
+      "type": "title",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "alert",
+        "heading": "「今日だけ」の約束",
+        "a": "カードが保存されていても",
+        "b": "次も家の人に確認",
+        "icon": "card",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 880,
+      "durationInFrames": 305,
+      "audio": "audio/c08s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 285,
+      "captions": [
+        {
+          "text": "家の人が一度だけ、買っていいと言いました。",
+          "start": 6,
+          "end": 113
+        },
+        {
+          "text": "カードの情報が残っていても、",
+          "start": 113,
+          "end": 183
+        },
+        {
+          "text": "次に買う前には、また許可をもらいます。",
+          "start": 183,
+          "end": 295
+        }
+      ],
+      "narration": "家の人が一度だけ、買っていいと言いました。カードの情報が残っていても、次に買う前には、また許可をもらいます。",
+      "idx": 3,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q038"
+    },
+    {
+      "character": null,
+      "id": "c08s05",
+      "type": "steps",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "steps",
+        "heading": "買いすぎに気づいたら",
+        "a": "それ以上買わない",
+        "b": "家の人と購入履歴を確認",
+        "icon": "game",
+        "credit": "教材提供キャラクター・自作図解",
+        "items": [
+          "それ以上買わない",
+          "家の人と購入履歴を確認"
+        ]
+      },
+      "from": 1185,
+      "durationInFrames": 350,
+      "audio": "audio/c08s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 330,
+      "captions": [
+        {
+          "text": "買いすぎたときは、まず購入を止めます。",
+          "start": 6,
+          "end": 110
+        },
+        {
+          "text": "家の人と一緒に、サービスの名前と、",
+          "start": 110,
+          "end": 205
+        },
+        {
+          "text": "買った日時や金額を、購入履歴で確かめます。",
+          "start": 205,
+          "end": 340
+        }
+      ],
+      "narration": "買いすぎたときは、まず購入を止めます。家の人と一緒に、サービスの名前と、買った日時や金額を、購入履歴で確かめます。",
+      "idx": 4,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q039"
+    },
+    {
+      "character": null,
+      "id": "c08s06",
+      "type": "image",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "photo",
+        "heading": "毎月の支払いに注意",
+        "a": "アプリを消しても",
+        "b": "支払いが続くことがある",
+        "icon": "phone",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 1535,
+      "durationInFrames": 337,
+      "audio": "audio/c08s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 317,
+      "captions": [
+        {
+          "text": "毎月料金を払うサービスでは、",
+          "start": 6,
+          "end": 81
+        },
+        {
+          "text": "アプリを消しても支払いが続くことがあります。",
+          "start": 81,
+          "end": 191
+        },
+        {
+          "text": "契約したところで解約の手続きを確認します。",
+          "start": 191,
+          "end": 327
+        }
+      ],
+      "narration": "毎月料金を払うサービスでは、アプリを消しても支払いが続くことがあります。契約したところで解約の手続きを確認します。",
+      "idx": 5,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q040"
+    },
+    {
+      "character": null,
+      "id": "c08s07",
+      "type": "title",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "chat",
+        "heading": "無料体験を始める前に",
+        "a": "料金が発生する日",
+        "b": "解約する方法",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 1872,
+      "durationInFrames": 277,
+      "audio": "audio/c08s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 257,
+      "captions": [
+        {
+          "text": "無料体験も、始める前に家の人と、",
+          "start": 6,
+          "end": 105
+        },
+        {
+          "text": "いつからお金がかかるか、",
+          "start": 105,
+          "end": 156
+        },
+        {
+          "text": "どうすれば解約できるかを調べておきます。",
+          "start": 156,
+          "end": 267
+        }
+      ],
+      "narration": "無料体験も、始める前に家の人と、いつからお金がかかるか、どうすれば解約できるかを調べておきます。",
+      "idx": 6,
+      "pose": "p7",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c08s08",
+      "type": "ending",
+      "visual": {
+        "chapter": 8,
+        "topic": "ゲームとお金",
+        "kind": "finish",
+        "heading": "ゲームを楽しむために",
+        "a": "買う前に合計を確認",
+        "b": "困ったら家の人へ",
+        "icon": "game",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "困ったら家の人へ"
+      },
+      "from": 2149,
+      "durationInFrames": 225,
+      "audio": "audio/c08s08.wav",
+      "audioOffset": 6,
+      "voiceFrames": 205,
+      "captions": [
+        {
+          "text": "買う前に、合計金額を確かめます。",
+          "start": 6,
+          "end": 108
+        },
+        {
+          "text": "困ったらすぐに家の人に話しましょう。",
+          "start": 108,
+          "end": 215
+        }
+      ],
+      "narration": "買う前に、合計金額を確かめます。困ったらすぐに家の人に話しましょう。",
+      "idx": 7,
+      "pose": "p2",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2374,
+  "seconds": 79.13,
+  "layout": "lesson",
+  "title": "第8章　ゲームとお金",
+  "thumb": {
+    "chapter": 8,
+    "line1": "毎日300円",
+    "line2": "30日で9,000円",
+    "face": 9,
+    "topic": "ゲームとお金"
+  },
+  "objectives": [
+    {
+      "id": "Q036",
+      "evidence": "無料で始められるゲームにも有料のアイテムがあります。"
+    },
+    {
+      "id": "Q037",
+      "evidence": "300円を30日分で9,000円です。"
+    },
+    {
+      "id": "Q038",
+      "evidence": "一度だけ購入を許された場合、カード情報が残っていても、次に買う前に家の人の許可が必要です。"
+    },
+    {
+      "id": "Q039",
+      "evidence": "それ以上の購入を止めて、家の人と購入日時、金額、サービス名を確かめます。"
+    },
+    {
+      "id": "Q040",
+      "evidence": "アプリを消しても毎月の支払いが続くことがあるので、契約先で解約手続きを確認します。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第8章「ゲームとお金」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/8"
+    },
+    {
+      "title": "総務省｜インターネットトラブル事例集（消費者庁の教材紹介）",
+      "publisher": "関連資料 R10",
+      "url": "https://www.kportal.caa.go.jp/teaching-material/000914/"
+    },
+    {
+      "title": "消費者庁｜消費者ホットライン",
+      "publisher": "関連資料 R16",
+      "url": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/"
+    },
+    {
+      "title": "国民生活センター・小学生／事例3",
+      "publisher": "関連資料 C20",
+      "url": "https://www.kokusen.go.jp/pdf/n-20240313_1.pdf#page=3"
+    },
+    {
+      "title": "国民生活センター・中学生／事例5",
+      "publisher": "関連資料 C18",
+      "url": "https://www.kokusen.go.jp/pdf/n-20240313_1.pdf#page=3"
+    },
+    {
+      "title": "東京都こたエール・相談例／課金の悩み",
+      "publisher": "関連資料 C45",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/ryoukin.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／無料期間",
+      "publisher": "関連資料 C46",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/ryoukin.html"
+    }
+  ],
+  "description": "無料で始めたゲームのお買い物。30日分の合計、家の人への確認、買いすぎたときの行動と解約の手順を紹介します。"
+}

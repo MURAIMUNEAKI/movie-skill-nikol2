@@ -1,0 +1,461 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "theme": "sky",
+  "series": "ネットの安全教室",
+  "style": "normal",
+  "presenter": {
+    "poses": {
+      "p1": "assets/01.png",
+      "p2": "assets/02.png",
+      "p3": "assets/03.png",
+      "p4": "assets/04.png",
+      "p5": "assets/05.png",
+      "p6": "assets/06.png",
+      "p7": "assets/07.png",
+      "p8": "assets/08.png",
+      "p9": "assets/09.png",
+      "p10": "assets/10.png",
+      "p11": "assets/11.png"
+    },
+    "credit": "ユーザー提供「ネットの安全教室」のキャラクター（11番は教材用に生成）"
+  },
+  "bgm": null,
+  "sfx": [
+    {
+      "from": 4,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 152,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 160,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 503,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 511,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 883,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 891,
+      "src": "audio/sfx/impact.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1205,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1536,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1546,
+      "src": "audio/sfx/pop.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1650,
+      "src": "audio/sfx/pop2.wav",
+      "volume": 0.45
+    },
+    {
+      "from": 1842,
+      "src": "audio/sfx/whoosh.wav",
+      "volume": 0.35
+    },
+    {
+      "from": 1816,
+      "src": "audio/sfx/riser.wav",
+      "volume": 0.25
+    },
+    {
+      "from": 1862,
+      "src": "audio/sfx/sparkle.wav",
+      "volume": 0.4
+    }
+  ],
+  "shots": [
+    {
+      "character": null,
+      "id": "c09s01",
+      "type": "title",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "open",
+        "heading": "クラスのグループ",
+        "a": "友達の写真に",
+        "b": "笑うスタンプが続く",
+        "icon": "talk",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 0,
+      "durationInFrames": 156,
+      "audio": "audio/c09s01.wav",
+      "audioOffset": 6,
+      "voiceFrames": 136,
+      "captions": [
+        {
+          "text": "友達の写真に、笑うスタンプが次々とつきました。",
+          "start": 6,
+          "end": 146
+        }
+      ],
+      "narration": "友達の写真に、笑うスタンプが次々とつきました。",
+      "idx": 0,
+      "pose": "p4",
+      "mouth": ""
+    },
+    {
+      "character": null,
+      "id": "c09s02",
+      "type": "title",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "device",
+        "heading": "本人も笑っているけれど",
+        "a": "イヤと言いにくいことも",
+        "b": "別のクラスに送らない",
+        "icon": "heart",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 156,
+      "durationInFrames": 351,
+      "audio": "audio/c09s02.wav",
+      "audioOffset": 6,
+      "voiceFrames": 331,
+      "captions": [
+        {
+          "text": "本人からも、笑顔のスタンプが返ってきました。",
+          "start": 6,
+          "end": 118
+        },
+        {
+          "text": "でも、嫌だと言い出せないのかもしれません。",
+          "start": 118,
+          "end": 226
+        },
+        {
+          "text": "別のクラスに送っていい合図ではありません。",
+          "start": 226,
+          "end": 341
+        }
+      ],
+      "narration": "本人からも、笑顔のスタンプが返ってきました。でも、嫌だと言い出せないのかもしれません。別のクラスに送っていい合図ではありません。",
+      "idx": 1,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q042"
+    },
+    {
+      "character": null,
+      "id": "c09s03",
+      "type": "title",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "chat",
+        "heading": "本人だけに声をかける",
+        "a": "写真は転送しない",
+        "b": "「よかったら話を聞くよ」",
+        "icon": "talk",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 507,
+      "durationInFrames": 380,
+      "audio": "audio/c09s03.wav",
+      "audioOffset": 6,
+      "voiceFrames": 360,
+      "captions": [
+        {
+          "text": "嫌がっている写真を、ほかの人には送りません。",
+          "start": 6,
+          "end": 125
+        },
+        {
+          "text": "本人だけに、こう声をかけます。",
+          "start": 125,
+          "end": 222
+        },
+        {
+          "text": "「さっきの写真、気になったよ。話を聞くよ」",
+          "start": 222,
+          "end": 370
+        }
+      ],
+      "narration": "嫌がっている写真を、ほかの人には送りません。本人だけに、こう声をかけます。「さっきの写真、気になったよ。話を聞くよ」",
+      "idx": 2,
+      "pose": "p7",
+      "mouth": "",
+      "goal": "Q041"
+    },
+    {
+      "character": null,
+      "id": "c09s04",
+      "type": "title",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "focus",
+        "heading": "送信を取り消しても",
+        "a": "相手が保存した写真は",
+        "b": "相手の端末に残る",
+        "icon": "camera",
+        "credit": "教材提供キャラクター・自作図解"
+      },
+      "from": 887,
+      "durationInFrames": 322,
+      "audio": "audio/c09s04.wav",
+      "audioOffset": 6,
+      "voiceFrames": 302,
+      "captions": [
+        {
+          "text": "送信を取り消しても、グループを抜けても、",
+          "start": 6,
+          "end": 101
+        },
+        {
+          "text": "相手がすでに保存した写真は消えません。",
+          "start": 101,
+          "end": 202
+        },
+        {
+          "text": "だからこそ、自分のところで止めます。",
+          "start": 202,
+          "end": 312
+        }
+      ],
+      "narration": "送信を取り消しても、グループを抜けても、相手がすでに保存した写真は消えません。だからこそ、自分のところで止めます。",
+      "idx": 3,
+      "pose": "p4",
+      "mouth": "",
+      "goal": "Q043"
+    },
+    {
+      "character": null,
+      "id": "c09s05",
+      "type": "image",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "photo",
+        "heading": "別のアプリで再発",
+        "a": "前に起きたことも",
+        "b": "一緒に先生に話す",
+        "icon": "school",
+        "credit": "AI生成背景・教材提供キャラクター",
+        "src": "assets/nine.png",
+        "ai": true
+      },
+      "from": 1209,
+      "durationInFrames": 331,
+      "audio": "audio/c09s05.wav",
+      "audioOffset": 6,
+      "voiceFrames": 311,
+      "captions": [
+        {
+          "text": "一度止まったいじめが、別のアプリで続いたら、",
+          "start": 6,
+          "end": 108
+        },
+        {
+          "text": "前の出来事も一緒に先生に話します。",
+          "start": 108,
+          "end": 215
+        },
+        {
+          "text": "いつ、どこで起きたかを伝えましょう。",
+          "start": 215,
+          "end": 321
+        }
+      ],
+      "narration": "一度止まったいじめが、別のアプリで続いたら、前の出来事も一緒に先生に話します。いつ、どこで起きたかを伝えましょう。",
+      "idx": 4,
+      "pose": "p11",
+      "mouth": "",
+      "goal": "Q044"
+    },
+    {
+      "character": null,
+      "id": "c09s06",
+      "type": "steps",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "steps",
+        "heading": "ゲームで悪口が続いたら",
+        "a": "部屋を出る・ミュート",
+        "b": "運営に通報する",
+        "icon": "game",
+        "credit": "教材提供キャラクター・自作図解",
+        "items": [
+          "部屋を出る・ミュート",
+          "運営に通報する"
+        ]
+      },
+      "from": 1540,
+      "durationInFrames": 306,
+      "audio": "audio/c09s06.wav",
+      "audioOffset": 6,
+      "voiceFrames": 286,
+      "captions": [
+        {
+          "text": "ゲームで悪口が続いたら、部屋を出たり、",
+          "start": 6,
+          "end": 100
+        },
+        {
+          "text": "ミュートで相手の声を消したりできます。",
+          "start": 100,
+          "end": 194
+        },
+        {
+          "text": "ゲームの運営にも通報できます。",
+          "start": 194,
+          "end": 296
+        }
+      ],
+      "narration": "ゲームで悪口が続いたら、部屋を出たり、ミュートで相手の声を消したりできます。ゲームの運営にも通報できます。",
+      "idx": 5,
+      "pose": "p9",
+      "mouth": "",
+      "goal": "Q045"
+    },
+    {
+      "character": null,
+      "id": "c09s07",
+      "type": "ending",
+      "visual": {
+        "chapter": 9,
+        "topic": "ネットいじめと投稿",
+        "kind": "finish",
+        "heading": "友達のためにできること",
+        "a": "写真は広げない",
+        "b": "声をかけるのは本人に",
+        "icon": "heart",
+        "credit": "教材提供キャラクター・自作図解",
+        "cta": "声をかけるのは本人に"
+      },
+      "from": 1846,
+      "durationInFrames": 253,
+      "audio": "audio/c09s07.wav",
+      "audioOffset": 6,
+      "voiceFrames": 233,
+      "captions": [
+        {
+          "text": "写真を広げず、本人だけに声をかけます。",
+          "start": 6,
+          "end": 124
+        },
+        {
+          "text": "困ったときは、先生の力も借りましょう。",
+          "start": 124,
+          "end": 243
+        }
+      ],
+      "narration": "写真を広げず、本人だけに声をかけます。困ったときは、先生の力も借りましょう。",
+      "idx": 6,
+      "pose": "p2",
+      "mouth": ""
+    }
+  ],
+  "totalFrames": 2099,
+  "seconds": 69.97,
+  "layout": "lesson",
+  "title": "第9章　ネットいじめと投稿",
+  "thumb": {
+    "chapter": 9,
+    "line1": "写真が届いた",
+    "line2": "私にできること",
+    "face": 4,
+    "topic": "ネットいじめと投稿"
+  },
+  "objectives": [
+    {
+      "id": "Q041",
+      "evidence": "写真を転送せず、「さっきの写真、大丈夫？」と本人だけに声をかけます。"
+    },
+    {
+      "id": "Q042",
+      "evidence": "本人が笑って返していても、嫌だと言い出せないのかもしれません。"
+    },
+    {
+      "id": "Q043",
+      "evidence": "送信を取り消したりグループを抜けたりしても、別の人が保存した画像は残ります。"
+    },
+    {
+      "id": "Q044",
+      "evidence": "別のアプリでいじめが続いたら、前にあったことも一緒に先生に伝えます。"
+    },
+    {
+      "id": "Q045",
+      "evidence": "ゲームで悪口が続くときは、退出したり、ミュートで相手の声を消したり、運営に通報したりできます。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ネットの安全教室　第9章「ネットいじめと投稿」",
+      "publisher": "教材本文・章末5問",
+      "date": "2026-12-27",
+      "url": "https://uchida-ai.jp/jh-student/#lesson/9"
+    },
+    {
+      "title": "家庭と学校の確認事項・別添3",
+      "publisher": "関連資料 R05",
+      "url": "https://www.mext.go.jp/content/20220303-mxt_shuukyo01-000020967_4.pdf"
+    },
+    {
+      "title": "文科省｜e-learningと動画番号の対応表",
+      "publisher": "関連資料 R07",
+      "url": "https://www.mext.go.jp/moral/pdf/moral-e-learning.pdf#page=2"
+    },
+    {
+      "title": "文部科学省｜24時間子供SOSダイヤル",
+      "publisher": "関連資料 R14",
+      "url": "https://www.mext.go.jp/a_menu/h30gouu7/1407291.htm"
+    },
+    {
+      "title": "東京都こたエール・相談例／部活動",
+      "publisher": "関連資料 C31",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/ijime_1.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／面白画像",
+      "publisher": "関連資料 C38",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/sakujo.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／送信取消",
+      "publisher": "関連資料 C34",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/sakujo.html"
+    },
+    {
+      "title": "東京都こたエール・相談例／チーム戦",
+      "publisher": "関連資料 C32",
+      "url": "https://www.tokyohelpdesk.metro.tokyo.lg.jp/consult/jirei/ijime_4.html"
+    }
+  ],
+  "description": "グループの写真を広げずに、友達を支える方法を紹介します。別のアプリでのいじめや、ゲーム内の悪口が続く場合の行動も取り上げます。"
+}
