@@ -3,13 +3,31 @@ import path from 'node:path'
 import {createHash} from 'node:crypto'
 import {execFileSync} from 'node:child_process'
 import assert from 'node:assert/strict'
+import {validPose, variants} from '../src/poses.js'
 const load=f=>JSON.parse(fs.readFileSync(f,'utf8').replace(/^\uFEFF/,''))
 const file=k=>'work/'+k+'/lesson.json'
-export function createProject(k){
+// Pick the least recently used new pose only when starting a project.
+// Rebuilding an existing one always uses its stored face.
+function nextFace(){
+ const last = new Map()
+ if(fs.existsSync('work')) for(const entry of fs.readdirSync('work',{withFileTypes:true})){
+  const f=file(entry.name)
+  if(!entry.isDirectory() || !fs.existsSync(f)) continue
+  try {
+   const face=load(f).thumbnail?.face
+   last.set(face,Math.max(last.get(face)||0,fs.statSync(f).mtimeMs))
+  } catch (error) {
+   if(!(error instanceof SyntaxError)) throw error
+  }
+ }
+ return [...variants].sort((a,b)=>(last.get(a.face)||0)-(last.get(b.face)||0))[0].face
+}
+export function createProject(k,face=nextFace()){
+ assert(validPose(face),'ポーズ番号を確認してください')
  if(/^\d+$|^all$/.test(k))throw Error('案件名は英字で始めてください')
  const x=load('examples/02.json')
  const {series,title,objectives,sources,description}=x
- const template={series,title,chapter:2,background:'',thumbnail:{line1:x.thumb.line1,line2:x.thumb.line2,face:x.thumb.face},objectives,sources,description,readings:{QR:'キューアール'},shots:x.shots.map(s=>{
+ const template={series,title,chapter:2,background:'',thumbnail:{line1:x.thumb.line1,line2:x.thumb.line2,face},objectives,sources,description,readings:{QR:'キューアール'},shots:x.shots.map(s=>{
   const {kind,icon,heading,a,b}=s.visual
   return {kind,icon,heading,a,b,pose:+s.pose.slice(1),goal:s.goal,lines:s.captions.map(c=>c.text)}
  })}
@@ -42,7 +60,6 @@ export async function buildProject(k,allowSpeech){
  const art=d.background||''
  if(art)assert(/^assets\/[a-z0-9_-]+\.(png|jpg|webp)$/i.test(art)&&fs.existsSync('public/'+art),'背景ファイルの指定を確認してください')
  for(const g of d.objectives)assert(g.evidence&&d.shots.some(s=>s.goal===g.id),'未対応 '+g.id)
- const validPose=i=>Number.isInteger(i)&&i>=1&&i<=11
  assert(validPose(d.thumbnail.face)&&d.thumbnail.line1&&d.thumbnail.line2)
  for(const s of d.shots){
   assert(validPose(s.pose)&&s.heading&&s.a&&s.b&&s.lines.length>0&&s.lines.every(l=>l.length>0&&l.length<=24),'ポーズ・見出し・字幕を確認 '+s.heading)

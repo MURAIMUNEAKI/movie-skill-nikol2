@@ -4,6 +4,28 @@
 
 [![第1章のサムネイル](examples/images/01.png)](examples/01.json)
 
+## サムネイルを見比べる
+
+にこるのポーズは全16種類です。12〜16は背景が透明な全身PNGです。下の見本では同じ見出しで、上段がショート用、下段が横長用です。
+
+![ストップ、虫眼鏡、驚き、盾、電話の縦横サムネイル比較](examples/images/poses-12-16.png)
+
+| 番号と素材 | 伝えたいこと | 見出しの例 |
+|---|---|---|
+| [12 ストップ](public/assets/12.png) | 開く前に止まる | そのリンク、待って！ |
+| [13 虫眼鏡](public/assets/13.png) | 本物か調べる | そのメール、本物？ |
+| [14 スマホに驚く](public/assets/14.png) | 身に覚えのない通知 | 私、送ってない！ |
+| [15 盾で守る](public/assets/15.png) | パスワードや認証で守る | 自分のアカウントを守る |
+| [16 電話で相談](public/assets/16.png) | 家族や先生に相談する | なくしたら、すぐ連絡 |
+
+依存関係をインストール後、`npm run covers -- 04 13` で第4章を虫眼鏡のポーズで試せます。音声合成は不要です。`out/04/` の中に比較用の `poses.png`、横長の `wide-13.png`（1280×720）、縦長の `short-13.png`（1080×1920）ができます。番号を変えても見本の原稿や既存のMP4は変わりません。
+
+新作では `npm run init -- myclass 13` のようにポーズを指定します。番号を省略すると、`work/*/lesson.json` を見て12〜16の未使用の番号を優先し、全て使用済みなら原稿の更新時刻が最も古い候補を選びます。初期値は原稿に保存され、再描画しても変わりません。公開履歴は参照しないため、直近の投稿と見比べて決めてください。
+
+見出しの編集後は `npm run covers -- myclass 15` で試し、採用する番号を `thumbnail.face` に設定します。通常のプレビューでも `thumbnail.png` と `thumbnail-short.png` を生成します（専用構成の第1章を除く）。12〜16の表紙はポーズに合わせた専用配色と配置で、本編の背景設定から独立しています。縦表紙の出力だけではショート動画自体は生成されません。
+
+[5枚の画像生成に使用したプロンプト](examples/pose-prompts.md)
+
 ## まず第2章を再現する
 
 [Node.js](https://nodejs.org/) 22以上とnpmを用意します。動作確認はWindows、Node.js 24で行いました。Gitを使わない方はGitHubの **Code → Download ZIP** から展開し、package.json があるフォルダで3行目から実行してください。
@@ -86,7 +108,7 @@ npm run render -- myclass
 |---|---|
 | series / chapter / title | シリーズ名は10字以内、章番号は1〜99。タイトル例は「第3章　友達の写真」 |
 | background | `public/assets/class.png` を用意したら `assets/class.png` と記入。16対9、文字なしで人物とカードの余白を残します。空欄なら付属の背景を使用 |
-| thumbnail | line1、line2に短い見出し、faceに1〜11のポーズ番号 |
+| thumbnail | line1、line2に短い見出し、faceに1〜16のポーズ番号 |
 | objectives | 各項目に一意の id と教材の根拠文 evidence を設定 |
 | shots | 導入 open から始め、最後は finish。各場面で heading、a、b、pose、icon、lines を設定。説明場面の goal で学習目標に対応させます |
 | lines / readings | lines は1行24文字までの字幕配列。文の切れ目で分割。readings は「QR」を「キューアール」と読む場合などの辞書 |
@@ -98,7 +120,7 @@ npm run render -- myclass
 
 ## 同梱素材と利用条件
 
-- `public/assets/` にキャラクター11ポーズと生成背景、`public/audio/` に82場面の日本語音声と効果音を収録。画像を入れ替える際は余白と `src/clips.json` の輪郭も確認してください。
+- `public/assets/` にキャラクター16ポーズと生成背景、`public/audio/` に82場面の日本語音声と効果音を収録。1〜11は既存の輪郭定義、12〜16はPNGの透明度を使用します。本編の `shots[].pose` でも1〜16を選べます。
 - キャラクターは教材制作のための提供素材です。見本の再現用に同梱しています。別用途での画像の配布や商用利用に際しては権利者に利用条件を確認してください。
 - Noto Sans JP は [SIL Open Font License 1.1](src/fonts/OFL.txt) です。[Remotionの利用条件](https://www.remotion.dev/license) と音声サービスの利用条件も確認してください。
 - 作業中の台本、合成した音声、完成動画、環境設定はGitの対象外です。独自に追加した画像は共有前に確認してください。

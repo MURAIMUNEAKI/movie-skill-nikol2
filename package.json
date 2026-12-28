@@ -10,6 +10,7 @@
   "scripts": {
     "check": "node scripts/movie.mjs check",
     "preview": "node scripts/movie.mjs preview",
+    "covers": "node scripts/movie.mjs covers",
     "render": "node scripts/movie.mjs render",
     "draft": "node scripts/movie.mjs draft",
     "init": "node scripts/movie.mjs init",
